@@ -1,7 +1,61 @@
 {
- "hash": "6b1d57abcf01a9801e78d982a766b1a8a7815d49",
- "atualizado_em": "2026-12-21T22:31:23Z",
+ "hash": "a44c2a37b801bfa7c4c11380b507989be1060ef0",
+ "atualizado_em": "2026-12-21T23:28:20Z",
  "items": [
+  {
+   "id": "34af5eceea5e1587",
+   "titulo": "Áudio: Volta à Câmara projeto sobre negociação trabalhista no setor público",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/volta-a-camara-projeto-sobre-negociacao-trabalhista-no-setor-publico",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado aprovou nesta segunda-feira (21) um projeto de lei que trata da representação sindical e da negociação de relações de trabalho no setor público (PL 1.893/2026). Como foi…",
+   "data": "2026-12-21T23:20:06Z",
+   "visto": "2026-12-21T23:28:20Z"
+  },
+  {
+   "id": "77575840765db4f4",
+   "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty. A…",
+   "data": "2026-12-21T23:18:00Z",
+   "visto": "2026-12-21T23:28:20Z"
+  },
+  {
+   "id": "157862c7cc7b5ae7",
+   "titulo": "Carne brasileira: Davi envia ao governo pedido de resposta a restrições da UE",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/carne-brasileira-davi-envia-ao-governo-pedido-de-resposta-a-restricoes-da-ue",
+   "fonte": "Agência Senado",
+   "resumo": "O presidente do Senado, Davi Alcolumbre, informou nesta segunda-feira (21), em Plenário, que encaminhou à ministra-chefe da Casa Civil, Miriam Belchior, ofício da senadora Tereza…",
+   "data": "2026-12-21T22:59:47Z",
+   "visto": "2026-12-21T23:28:20Z"
+  },
+  {
+   "id": "94901ffc2398bd6d",
+   "titulo": "Regulamentação da profissão de brigadista florestal vai à sanção",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao",
+   "fonte": "Agência Senado",
+   "resumo": "O Plenário do Senado aprovou nesta segunda-feira (21) o projeto de lei que cria e regulamenta a profissão de brigadista florestal. O projeto (PL 3.485/2024) estabelece regras…",
+   "data": "2026-12-21T22:47:08Z",
+   "visto": "2026-12-21T23:28:20Z"
+  },
+  {
+   "id": "50d8cf003ce3a41a",
+   "titulo": "Destaques da semana (14 a 18 de dezembro)",
+   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/destaques-da-semana-14-a-18-de-dezembro",
+   "fonte": "Agência Senado",
+   "resumo": "",
+   "data": "2026-12-21T22:41:28Z",
+   "visto": "2026-12-21T23:28:20Z"
+  },
+  {
+   "id": "465e238c665719d0",
+   "titulo": "Vídeo: Restrições à carne brasileira: Davi defende Lei da Reciprocidade com União Europeia",
+   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/restricoes-a-carne-brasileira-davi-defende-lei-da-reciprocidade-com-uniao-europeia",
+   "fonte": "Agência Senado",
+   "resumo": "Nesta segunda-feira (21), o presidente Davi Alcolumbre (União-AP) endossou manifestação da senadora Tereza Cristina (PP-MS) sobre as restrições impostas pela União Europeia (UE) à…",
+   "data": "2026-12-21T22:34:39Z",
+   "visto": "2026-12-21T23:28:20Z"
+  },
   {
    "id": "9ebd76856ff06a81",
    "titulo": "Áudio: Senado aprova reajuste das custas da Justiça do Trabalho e criação de vagas em TRFs",
