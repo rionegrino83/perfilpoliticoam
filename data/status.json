@@ -8,8 +8,8 @@
   "itens": 10
  },
  "Agência Senado": {
-  "ok": false,
-  "erro": "URLError: <urlopen error timed out>"
+  "ok": true,
+  "itens": 15
  },
  "Agência Amazonas (Governo do AM)": {
   "ok": false,
