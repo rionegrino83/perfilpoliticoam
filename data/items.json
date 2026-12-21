@@ -1,7 +1,16 @@
 {
- "hash": "fdd9e4a7d57c9a99513f3e4c0a417cc4e720fd1d",
- "atualizado_em": "2026-12-21T14:45:33Z",
+ "hash": "d47e634e2c4a049767254b30a034ac6d531d6254",
+ "atualizado_em": "2026-12-21T15:42:20Z",
  "items": [
+  {
+   "id": "a2ab7be0a7163333",
+   "titulo": "Omar Aziz confirma secretários para a gestão pública a partir de 2027",
+   "link": "https://amazonasatual.com.br/omar-aziz-confirma-secretarios-para-a-gestao-publica-a-partir-de-2027/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Governador eleito confirmou os nomes de Dan Câmara, Rossieli Soares, José Roque Nunes, Joyce Coelho e Márcio Noronha para assumir secretarias",
+   "data": "2026-12-21T14:52:44Z",
+   "visto": "2026-12-21T15:42:20Z"
+  },
   {
    "id": "9199fba205594ab8",
    "titulo": "Governadores do Nordeste discutem investimentos e clima com União",
@@ -39,6 +48,15 @@
    "visto": "2026-12-21T14:45:33Z"
   },
   {
+   "id": "5f435751711814ea",
+   "titulo": "Projeto institui Marco Legal da Emergência Climática para agilizar ações públicas",
+   "link": "https://amazonasatual.com.br/projeto-institui-marco-legal-da-emergencia-climatica-para-agilizar-acoes-publicas/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Proposta foi apresentada pela deputada federal Marina Silva (Rede-SP) e cria o Sistema Único de Segurança Climática",
+   "data": "2026-12-21T13:53:00Z",
+   "visto": "2026-12-21T15:42:20Z"
+  },
+  {
    "id": "20a8a7e694798c36",
    "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus na eleição",
    "link": "https://amazonasatual.com.br/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-na-eleicao/",
@@ -46,6 +64,15 @@
    "resumo": "A redução da frota de ônibus ocorreu em Salvador (BA) no segundo turno da eleição para presidente da República",
    "data": "2026-12-21T13:50:00Z",
    "visto": "2026-12-21T14:45:33Z"
+  },
+  {
+   "id": "5c212a54db1c5236",
+   "titulo": "Audo Faleiro assumirá Itamaraty com a missão de apaziguar relação com os EUA",
+   "link": "https://amazonasatual.com.br/audo-faleiro-assumira-itamaraty-com-comissao-de-apaziguar-relacao-com-os-eua/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Novo ministro das Relações Exteriores também terá que administrar a crise do Mercosul com Argentina e Uruguai",
+   "data": "2026-12-21T13:45:00Z",
+   "visto": "2026-12-21T15:42:20Z"
   },
   {
    "id": "e9611a7a7e47f025",
