@@ -1,7 +1,7 @@
 {
  "Amazonas Atual": {
   "ok": true,
-  "itens": 4
+  "itens": 3
  },
  "Agência Brasil — Política": {
   "ok": true,
@@ -12,8 +12,8 @@
   "itens": 15
  },
  "Agência Amazonas (Governo do AM)": {
-  "ok": false,
-  "erro": "URLError: <urlopen error timed out>"
+  "ok": true,
+  "itens": 7
  },
  "Assembleia Legislativa do Amazonas": {
   "ok": false,
