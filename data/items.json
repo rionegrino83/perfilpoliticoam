@@ -1,7 +1,43 @@
 {
- "hash": "7e0cc9bd411ae62674eaf5f827fa6141f5e7bff2",
- "atualizado_em": "2026-12-21T21:32:23Z",
+ "hash": "6b1d57abcf01a9801e78d982a766b1a8a7815d49",
+ "atualizado_em": "2026-12-21T22:31:23Z",
  "items": [
+  {
+   "id": "9ebd76856ff06a81",
+   "titulo": "Áudio: Senado aprova reajuste das custas da Justiça do Trabalho e criação de vagas em TRFs",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-reajuste-das-custas-da-justica-do-trabalho-e-criacao-de-vagas-em-trfs",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado aprovou nesta segunda (21) o PL 1.290/2022, projeto que prevê o reajuste anual das custas e dos emolumentos da Justiça do Trabalho pelo IPCA e cria o Fundo Especial da…",
+   "data": "2026-12-21T22:20:33Z",
+   "visto": "2026-12-21T22:31:23Z"
+  },
+  {
+   "id": "5d964466ee806918",
+   "titulo": "Negociação coletiva no serviço público volta à Câmara com mudança do Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/negociacao-coletiva-no-servico-publico-volta-a-camara-com-mudanca-do-senado",
+   "fonte": "Agência Senado",
+   "resumo": "Servidores e empregados públicos poderão ter ao menos uma rodada anual de negociação com a administração sobre remuneração, carreira e condições de trabalho. É o que prevê o…",
+   "data": "2026-12-21T21:51:14Z",
+   "visto": "2026-12-21T22:31:23Z"
+  },
+  {
+   "id": "7f52238d76745077",
+   "titulo": "Projeto que cria Política Nacional Mais Cultura nas Escolas vai à sanção",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/projeto-que-cria-politica-nacional-mais-cultura-nas-escolas-vai-a-sancao",
+   "fonte": "Agência Senado",
+   "resumo": "O Plenário do Senado aprovou nesta segunda-feira (21) o projeto de lei que cria a Política Nacional Mais Cultura nas Escolas. O objetivo é fortalecer as escolas públicas de…",
+   "data": "2026-12-21T21:50:34Z",
+   "visto": "2026-12-21T22:31:23Z"
+  },
+  {
+   "id": "ca9bd674ea5588a5",
+   "titulo": "Função pedagógica em secretaria de Educação poderá contar como magistério",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio",
+   "fonte": "Agência Senado",
+   "resumo": "Professores que exercem atividades de caráter predominantemente pedagógico em secretarias de Educação poderão contar esse tempo para fins de aposentadoria, decidiu o Senado nesta…",
+   "data": "2026-12-21T21:38:36Z",
+   "visto": "2026-12-21T22:31:23Z"
+  },
   {
    "id": "b86e6fe12bb73c56",
    "titulo": "Áudio: Plenário pode votar acompanhamento de pacientes desde a suspeita de câncer",
