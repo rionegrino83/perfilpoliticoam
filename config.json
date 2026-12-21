@@ -1,0 +1,69 @@
+{
+  "site": {
+    "nome": "Perfil Político AM",
+    "slogan": "Política do Amazonas e do Brasil, atualizada o dia todo",
+    "descricao": "Painel automático de política do Amazonas e política nacional: títulos, resumos curtos e link direto para a fonte original.",
+    "dominio": "perfilpoliticoam.com.br",
+    "contato_email": "contato@perfilpoliticoam.com.br",
+    "idioma": "pt-BR",
+    "fuso": "America/Manaus",
+    "nota_editor": "",
+    "cloudflare_beacon_token": ""
+  },
+  "limites": {
+    "itens_por_fonte": 15,
+    "max_itens_total": 150,
+    "max_dias": 10,
+    "resumo_max_caracteres": 180
+  },
+  "links_bloqueados": [],
+  "feeds": [
+    {
+      "nome": "Amazonas Atual",
+      "url": "https://amazonasatual.com.br/feed/",
+      "site": "https://amazonasatual.com.br",
+      "enabled": true,
+      "termos": ["politic", "governo", "governador", "prefeit", "deputad", "senador", "senado", "vereador", "eleic", "eleitor", "assembleia", "aleam", "camara", "tse", "tre-am", "stf", "congresso", "ministro", "planalto", "lula", "bolsonaro", "partido", "pec ", "reforma"]
+    },
+    {
+      "nome": "Agência Brasil — Política",
+      "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "site": "https://agenciabrasil.ebc.com.br/politica",
+      "enabled": true
+    },
+    {
+      "nome": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/rss",
+      "site": "https://www12.senado.leg.br/noticias",
+      "enabled": true
+    },
+    {
+      "nome": "Agência Amazonas (Governo do AM)",
+      "url": "https://agenciaamazonas.am.gov.br/feed/",
+      "site": "https://agenciaamazonas.am.gov.br",
+      "enabled": true,
+      "obs": "Feed não confirmado. Se falhar, o log do GitHub mostra e o resto segue."
+    },
+    {
+      "nome": "Assembleia Legislativa do Amazonas",
+      "url": "https://www.aleam.gov.br/feed/",
+      "site": "https://www.aleam.gov.br",
+      "enabled": true,
+      "obs": "Feed não confirmado. Se falhar, o log do GitHub mostra e o resto segue."
+    },
+    {
+      "nome": "Agência Câmara",
+      "url": "https://www.camara.leg.br/noticias/rss/dinamico/ULTIMAS-NOTICIAS",
+      "site": "https://www.camara.leg.br/noticias",
+      "enabled": false,
+      "obs": "Desligado: na minha checagem o feed veio sem itens. Ligue e veja no log se voltou."
+    },
+    {
+      "nome": "g1 Amazonas",
+      "url": "https://g1.globo.com/rss/g1/am/",
+      "site": "https://g1.globo.com/am/amazonas/",
+      "enabled": false,
+      "obs": "Desligado por padrão: veículo comercial grande."
+    }
+  ]
+}
