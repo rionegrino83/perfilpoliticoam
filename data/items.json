@@ -1,7 +1,52 @@
 {
- "hash": "20920550bb643780457832793d5169b6c6529ee0",
- "atualizado_em": "2026-12-21T17:34:28Z",
+ "hash": "c347ad2b286541440e4dd427bef0c352c8be2bf0",
+ "atualizado_em": "2026-12-21T18:38:51Z",
  "items": [
+  {
+   "id": "5a3fcb9fe2c2ca8d",
+   "titulo": "Confira os destaques do Senado na área da saúde em 2026",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026",
+   "fonte": "Agência Senado",
+   "resumo": "Um dos destaques da atuação do Senado na área da saúde, neste ano, foi a aprovação da aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às…",
+   "data": "2026-12-21T18:17:49Z",
+   "visto": "2026-12-21T18:38:51Z"
+  },
+  {
+   "id": "5bea87e24e71999c",
+   "titulo": "Comediante ironiza governador por alagamentos em São Paulo",
+   "link": "https://amazonasatual.com.br/comediante-ironiza-governador-por-alagamentos-em-sao-paulo/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Marcelo Adnet divulgou que o governo reduziu verbas para saneamento e prevenção a enchentes",
+   "data": "2026-12-21T18:12:43Z",
+   "visto": "2026-12-21T18:38:51Z"
+  },
+  {
+   "id": "a97a46a235bd8f88",
+   "titulo": "Prefeitura credenciará hospitais privados para realizar 12 mil cirurgias",
+   "link": "https://amazonasatual.com.br/prefeitura-credenciara-hospitais-privados-para-realizar-12-mil-cirurgias/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Entre os procedimentos previstos estão 4,5 mil cirurgias de vesícula e 2,3 mil para correção de hérnias",
+   "data": "2026-12-21T18:01:24Z",
+   "visto": "2026-12-21T18:38:51Z"
+  },
+  {
+   "id": "eb1b5b04c7e3ea34",
+   "titulo": "STF homologa acordo e reforma tributária é adiada para março de 2027",
+   "link": "https://amazonasatual.com.br/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Com a decisão, no primeiro bimestre de 2027 será mantido integralmente o regime tributário em vigor até 31 de dezembro de 2026",
+   "data": "2026-12-21T17:50:39Z",
+   "visto": "2026-12-21T18:38:51Z"
+  },
+  {
+   "id": "28a298a30b8bbe62",
+   "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou que a votação do Projeto de Lei (PL) 2338/23, que institui a Lei Geral de Inteligência Artificial…",
+   "data": "2026-12-21T17:35:00Z",
+   "visto": "2026-12-21T18:38:51Z"
+  },
   {
    "id": "5014c6bdde829068",
    "titulo": "Áudio: Projeto fixa cota para pessoas com deficiência em publicidade do governo",
