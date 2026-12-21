@@ -1,7 +1,115 @@
 {
- "hash": "1d41933cc29f8c345c30c886e17a4b122d31e0ed",
- "atualizado_em": "2026-12-21T19:38:03Z",
+ "hash": "7e0cc9bd411ae62674eaf5f827fa6141f5e7bff2",
+ "atualizado_em": "2026-12-21T21:32:23Z",
  "items": [
+  {
+   "id": "b86e6fe12bb73c56",
+   "titulo": "Áudio: Plenário pode votar acompanhamento de pacientes desde a suspeita de câncer",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-pode-votar-acompanhamento-de-pacientes-desde-a-suspeita-de-cancer",
+   "fonte": "Agência Senado",
+   "resumo": "Seguiu para votação no Plenário do Senado o projeto que estende às pessoas com suspeita de câncer o acompanhamento individualizado já concedido aos pacientes com diagnóstico…",
+   "data": "2026-12-21T21:28:07Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "9d6e5c47400123d4",
+   "titulo": "Senado Cultural recebe quase 1,5 mil visitantes nos primeiros 10 dias",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/senado-cultural-recebe-quase-1-5-mil-visitantes-nos-primeiros-10-dias",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado Cultural - Senador Eunício Oliveira recebeu 1.473 visitantes desde que abriu ao público. Inaugurado no dia 9 de dezembro, o espaço oferece a exposição Senado em…",
+   "data": "2026-12-21T21:22:10Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "254c471ae60ae3c0",
+   "titulo": "Aprovada criação de 48 cargos de desembargador federal",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/aprovada-criacao-de-48-cargos-de-desembargador-federal",
+   "fonte": "Agência Senado",
+   "resumo": "O Plenário do Senado aprovou, nesta segunda-feira (21), um projeto de lei que cria 48 cargos de desembargador federal nos Tribunais Regionais Federais (TRF) da 1ª à 5ª Região. A…",
+   "data": "2026-12-21T21:15:08Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "697a6d0dba9243e4",
+   "titulo": "Medida provisória autoriza empréstimo de R$ 3 bilhões para socorrer BRB",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/medida-provisoria-autoriza-emprestimo-de-r-3-bilhoes-para-socorrer-brb",
+   "fonte": "Agência Senado",
+   "resumo": "O governo federal editou uma medida provisória — a MP 1.408/2026 — que estabelece mecanismos para viabilizar o acordo de socorro financeiro ao Banco de Brasília (BRB). O acordo…",
+   "data": "2026-12-21T21:04:16Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "f85da5bbf846bb39",
+   "titulo": "Senado autoriza empréstimo de US$ 540 milhões do BID para o Piauí",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/senado-autoriza-emprestimo-de-us-540-milhoes-do-bid-para-o-piaui",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado autorizou nesta segunda-feira (21) o governo do Piauí a contratar empréstimo de US$ 540 milhões do Banco Interamericano de Desenvolvimento (BID). Os recursos serão usados…",
+   "data": "2026-12-21T20:53:13Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "86d614df940b921d",
+   "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) uma proposta para classificar como prática abusiva a obsolescência programada e a recusa a realizar a manutenção de produto…",
+   "data": "2026-12-21T20:45:00Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "9e737b5e2757fd89",
+   "titulo": "Confúcio lamenta morte de Eliseu Alves, um dos fundadores da Embrapa",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confucio-lamenta-morte-de-eliseu-alves-um-dos-fundadores-da-embrapa",
+   "fonte": "Agência Senado",
+   "resumo": "O senador Confúcio Moura (MDB-RO) homenageou nesta segunda-feira (21) o pesquisador Eliseu Alves, um dos idealizadores e primeiros dirigentes da Empresa Brasileira de Pesquisa…",
+   "data": "2026-12-21T20:34:04Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "1f27525fcfcd3ccb",
+   "titulo": "Reajuste das taxas da Justiça do Trabalho segue para sanção",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/reajuste-das-taxas-da-justica-do-trabalho-segue-para-sancao",
+   "fonte": "Agência Senado",
+   "resumo": "O Plenário do Senado aprovou nesta segunda-feira (21) o reajuste das custas e emolumentos (taxas) da Justiça do Trabalho pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA)…",
+   "data": "2026-12-21T20:33:15Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "a03c1ceb3590ca60",
+   "titulo": "Girão cita censura e pede transparência no caso Maria da Penha",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/girao-cita-censura-e-pede-transparencia-no-caso-maria-da-penha",
+   "fonte": "Agência Senado",
+   "resumo": "O senador Eduardo Girão (Novo-CE) criticou, nesta segunda-feira (21), decisões judiciais que restringiram manifestações públicas de Marco Antônio Heredia Viveros, ex-marido de…",
+   "data": "2026-12-21T20:31:47Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "64106d9be3f563e9",
+   "titulo": "Áudio: IFI projeta evolução da dívida pública nos próximos anos",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ifi-projeta-evolucao-da-divida-publica-nos-proximos-anos",
+   "fonte": "Agência Senado",
+   "resumo": "O Relatório de Acompanhamento Fiscal (RAF) de dezembro, produzido pela Instituição Fiscal Independente (IFI), faz uma projeção da evolução da dívida pública do país nos próximos…",
+   "data": "2026-12-21T20:31:08Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "fc87ccff0d3c3582",
+   "titulo": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O governador de Sergipe, Fábio Mitidieri (PSD), foi eleito para presidir o Consórcio Nordeste em 2027. O grupo reúne, desde 2019, os nove estados da região com o objetivo de…",
+   "data": "2026-12-21T20:31:00Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
+  {
+   "id": "62223220585b6fec",
+   "titulo": "Jorge Seif destaca projetos nas áreas de saúde e segurança pública",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/jorge-seif-destaca-projetos-nas-areas-de-saude-e-seguranca-publica",
+   "fonte": "Agência Senado",
+   "resumo": "O senador Jorge Seif (PL-SC) apresentou nesta segunda-feira (21) um balanço da primeira metade de seu mandato no Senado. Em pronunciamento no Plenário, ele citou propostas nas…",
+   "data": "2026-12-21T19:49:26Z",
+   "visto": "2026-12-21T21:32:23Z"
+  },
   {
    "id": "dbe430f8c36f4804",
    "titulo": "Mourão alerta para cenário difícil em 2027",
