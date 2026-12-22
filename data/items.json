@@ -1,7 +1,43 @@
 {
- "hash": "b531284e46e614d169eb24802fad99557e408a77",
- "atualizado_em": "2026-12-22T11:36:32Z",
+ "hash": "3fea3f2e1e029e5fff700b3d59e6524e910920c9",
+ "atualizado_em": "2026-12-22T12:45:42Z",
  "items": [
+  {
+   "id": "3289ff2c94d05164",
+   "titulo": "MPF aciona Justiça e cobra R$ 6,5 milhões por ameaças a deputada eleita",
+   "link": "https://amazonasatual.com.br/mpf-aciona-justica-e-cobra-r-65-milhoes-por-ameacas-a-deputada-eleita/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Ação é contra influenciador e as redes sociais TikTok, Instagram, Facebook e X por ataques à deputada Ana Lisa Santos Silva",
+   "data": "2026-12-22T12:15:52Z",
+   "visto": "2026-12-22T12:45:42Z"
+  },
+  {
+   "id": "090220540c82b11a",
+   "titulo": "MPE processa governador Roberto Cidade por uso eleitoral da Aadesam",
+   "link": "https://amazonasatual.com.br/mpe-processa-governador-roberto-cidade-por-uso-eleitoral-da-aadesam/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Ministério Público Eleitoral afirma que foi identificado pagamento via Pix entre R$ 1 mil e R$ 3 mil para pessoas físicas na campanha eleitoral",
+   "data": "2026-12-22T12:05:44Z",
+   "visto": "2026-12-22T12:45:42Z"
+  },
+  {
+   "id": "81cf96c314bc23bc",
+   "titulo": "Áudio: Regulamentação da profissão de brigadista florestal vai à sanção",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado aprovou nesta segunda-feira (21) o projeto que cria e regulamenta a profissão de brigadista florestal. O PL 3.485/2024, que segue para sanção presidencial, prevê…",
+   "data": "2026-12-22T12:05:10Z",
+   "visto": "2026-12-22T12:45:42Z"
+  },
+  {
+   "id": "dba20dd48cf03708",
+   "titulo": "Vídeo: Senado aprovou 30 propostas prioritárias para o Executivo, diz líder do governo",
+   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprovou-30-propostas-prioritarias-para-o-executivo-diz-lider-do-governo",
+   "fonte": "Agência Senado",
+   "resumo": "Em balanço apresentado nesta segunda-feira (21), a senadora Teresa Leitão (PT-PE) destacou que o Senado aprovou 30 matérias consideradas prioritárias pelo governo federal em menos…",
+   "data": "2026-12-22T12:00:06Z",
+   "visto": "2026-12-22T12:45:42Z"
+  },
   {
    "id": "c554a1dd3c08b8a5",
    "titulo": "Gilmar Mendes restabelece desconto de mensalidades do Sintjam em folha",
