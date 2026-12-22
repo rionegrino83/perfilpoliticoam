@@ -1,7 +1,70 @@
 {
- "hash": "60ceaf47ae93d955800189716f1e9143c7dc5a22",
- "atualizado_em": "2026-12-22T15:40:30Z",
+ "hash": "927c150abbc3bd19a3346c8190f93a2eb45de86c",
+ "atualizado_em": "2026-12-22T16:41:28Z",
  "items": [
+  {
+   "id": "6d65802c5819a700",
+   "titulo": "Áudio: Senado Cultural alcança quase 1,5 mil visitantes em 10 dias de inauguração",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-alcanca-quase-1-5-mil-visitantes-em-10-dias-de-inauguracao",
+   "fonte": "Agência Senado",
+   "resumo": "Desde a inauguração, em 9 de dezembro, o Senado Cultural - Senador Eunício Oliveira recebeu 1.473 visitantes. O espaço oferece a exposição Senado em Movimento: 200 Anos de…",
+   "data": "2026-12-22T16:34:06Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
+  {
+   "id": "a65ed4ea697db63c",
+   "titulo": "Áudio: Projeto que cria o Dia Nacional da Dança Afro-Brasileira vai à sanção",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-que-cria-o-dia-nacional-da-danca-afro-brasileira-vai-a-sancao",
+   "fonte": "Agência Senado",
+   "resumo": "A Comissão de Educação e Cultura do Senado (CE) aprovou na semana passada o projeto de lei que institui 18 de agosto como o Dia Nacional da Dança Afro-Brasileira. O projeto (PL…",
+   "data": "2026-12-22T16:28:15Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
+  {
+   "id": "593d0195596eafc0",
+   "titulo": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
+   "fonte": "Agência Senado",
+   "resumo": "Ao discursar em Plenário nesta terça-feira (22), o senador Veneziano Vital do Rêgo (MDB-PB) cobrou a continuidade das investigações sobre Daniel Vorcaro e as bets — forma de…",
+   "data": "2026-12-22T16:18:32Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
+  {
+   "id": "8bfc1bf5e15fea08",
+   "titulo": "Áudio: Senado Cultural mantém programação no período da posse presidencial",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-mantem-programacao-no-periodo-da-posse-presidencial",
+   "fonte": "Agência Senado",
+   "resumo": "A visitação ao Congresso Nacional está suspensa para serviços de manutenção e preparativos para a posse presidencial, marcada para 5 de janeiro. As visitas guiadas serão retomadas…",
+   "data": "2026-12-22T15:51:03Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
+  {
+   "id": "97ff02a2d6d38d8a",
+   "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio…",
+   "data": "2026-12-22T15:43:00Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
+  {
+   "id": "becebc46f771a42e",
+   "titulo": "Áudio: Flávio Arns destaca política industrial e inovação entre avanços da CCT",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/flavio-arns-destaca-politica-industrial-e-inovacao-entre-avancos-da-cct",
+   "fonte": "Agência Senado",
+   "resumo": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias nos últimos dois anos, período em que foi presidida pelo senador…",
+   "data": "2026-12-22T15:40:17Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
+  {
+   "id": "6a3521d2204e57db",
+   "titulo": "Em pronunciamento, Zequinha Marinho se despede do Senado",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/em-pronunciamento-zequinha-marinho-se-despede-do-senado",
+   "fonte": "Agência Senado",
+   "resumo": "O senador Zequinha Marinho (Pode-PA) fez um pronunciamento de despedida do Senado nesta terça-feira (22). Ele apresentou um balanço de sua atuação legislativa e destacou…",
+   "data": "2026-12-22T15:38:53Z",
+   "visto": "2026-12-22T16:41:28Z"
+  },
   {
    "id": "cd833fb0d80d3d0d",
    "titulo": "MPE pede multa a Cidade e delegado por uso da polícia contra adversária",
@@ -91,6 +154,15 @@
    "resumo": "Gilmar Mendes propôs restringir decisões individuais sobre determinações de outro ministro, mas sugestão foi rejeitada",
    "data": "2026-12-22T13:36:15Z",
    "visto": "2026-12-22T13:53:49Z"
+  },
+  {
+   "id": "8ffc90387367dc36",
+   "titulo": "Fonteles (PI) tem melhor avaliação e Roberto Cidade (AM) a pior entre os governadores",
+   "link": "https://amazonasatual.com.br/fonteles-pi-tem-melhor-avaliacao-e-roberto-cidade-am-a-pior-entre-os-governadores/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Avaliação foi revelada pela Quaest em pesquisa sobre os governadores dos 27 estados e do Distrito Federal",
+   "data": "2026-12-22T13:33:00Z",
+   "visto": "2026-12-22T16:41:28Z"
   },
   {
    "id": "9237e55fa88ff696",
