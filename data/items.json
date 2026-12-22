@@ -1,6 +1,6 @@
 {
- "hash": "2794560c67757bb57b503508e0876228eaab402b",
- "atualizado_em": "2026-12-22T20:36:23Z",
+ "hash": "95ccd028f06e63de521af493c1d3553c9fd55e75",
+ "atualizado_em": "2026-12-22T21:28:33Z",
  "items": [
   {
    "id": "cd68fc6c89fb83bc",
@@ -10,6 +10,33 @@
    "resumo": "Renato Junior, prefeito de Manaus, informou que a liberação da Praia da Ponta Negra ocorre porque o nível do Rio Negro subiu",
    "data": "2026-12-22T19:57:35Z",
    "visto": "2026-12-22T20:36:23Z"
+  },
+  {
+   "id": "a73887166589c77b",
+   "titulo": "Áudio: Davi encaminha ao Planalto ofício sobre veto europeu à carne brasileira",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira",
+   "fonte": "Agência Senado",
+   "resumo": "O presidente Davi Alcolumbre informou em Plenário, na segunda-feira (21), que encaminhou à Casa Civil da Presidência da República um ofício da senadora Tereza Cristina (PP-MS). O…",
+   "data": "2026-12-22T19:07:17Z",
+   "visto": "2026-12-22T21:28:33Z"
+  },
+  {
+   "id": "cf791aad90601383",
+   "titulo": "Áudio: Congresso vai analisar autorização de empréstimo de R$ 3 bilhões ao BRB",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb",
+   "fonte": "Agência Senado",
+   "resumo": "A Presidência da República editou no sábado uma medida provisória — a MP 1.408/2026 — que autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília (BRB)…",
+   "data": "2026-12-22T19:07:02Z",
+   "visto": "2026-12-22T21:28:33Z"
+  },
+  {
+   "id": "7d09aad9465c8614",
+   "titulo": "Áudio: Idade máxima para vacinação contra HPV no SUS pode passar de 14 para 25 anos",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/idade-maxima-para-vacinacao-contra-hpv-no-sus-pode-passar-de-14-para-25-anos",
+   "fonte": "Agência Senado",
+   "resumo": "O aumento de 14 para 25 anos da idade máxima para a vacinação gratuita contra o HPV pelo Sistema Único de Saúde (SUS) foi aprovada pelos senadores e seguiu para análise da Câmara…",
+   "data": "2026-12-22T19:02:03Z",
+   "visto": "2026-12-22T21:28:33Z"
   },
   {
    "id": "d3a8c8a70df59ebc",
