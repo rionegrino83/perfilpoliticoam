@@ -1,15 +1,69 @@
 {
- "hash": "11251e769dd9f3d3279ba5fa9a018eb46efc5132",
- "atualizado_em": "2026-12-22T14:43:41Z",
+ "hash": "60ceaf47ae93d955800189716f1e9143c7dc5a22",
+ "atualizado_em": "2026-12-22T15:40:30Z",
  "items": [
   {
+   "id": "cd833fb0d80d3d0d",
+   "titulo": "MPE pede multa a Cidade e delegado por uso da polícia contra adversária",
+   "link": "https://amazonasatual.com.br/mpe-pede-multa-a-cidade-e-delegado-por-uso-da-policia-contra-adversaria/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Ministério Público Eleitoral acusa governador e delegado de usar material de campanha de Maria do Carmo Seffair em entrevista sobre apreensão de drogas",
+   "data": "2026-12-22T15:33:33Z",
+   "visto": "2026-12-22T15:40:30Z"
+  },
+  {
+   "id": "179a8fad0bf083fa",
+   "titulo": "Girão cobra apuração de conflitos de interesse no futebol brasileiro",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
+   "fonte": "Agência Senado",
+   "resumo": "O senador Eduardo Girão (Novo-CE) cobrou a apuração de possíveis conflitos de interesse envolvendo a fiscalização financeira dos clubes de futebol e a atuação de fundos de…",
+   "data": "2026-12-22T15:32:28Z",
+   "visto": "2026-12-22T15:40:30Z"
+  },
+  {
+   "id": "e2ad0ca195af9fb0",
+   "titulo": "Izalci cobra transparência sobre medidas para recuperar BRB",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
+   "fonte": "Agência Senado",
+   "resumo": "O senador Izalci Lucas (PL-DF) cobrou transparência sobre os custos e os riscos da operação para recuperar o Banco de Brasília (BRB). Em pronunciamento nesta terça-feira (22), ele…",
+   "data": "2026-12-22T15:25:02Z",
+   "visto": "2026-12-22T15:40:30Z"
+  },
+  {
+   "id": "1ebfd701d9be7ced",
+   "titulo": "Trabalhadores da Educação receberão bônus entre R$ 2,5 mil e R$ 7,5 mil",
+   "link": "https://amazonasatual.com.br/trabalhadores-da-educacao-receberao-bonus-entre-r-25-mil-e-r-75-mil/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Valores foram anunciados pelo prefeito de Manaus, Renato Júnior, na manhã desta terça-feira, em reunião com os profissionais da Educação",
+   "data": "2026-12-22T15:13:36Z",
+   "visto": "2026-12-22T15:40:30Z"
+  },
+  {
+   "id": "3dfc33825b05a1d7",
+   "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando…",
+   "data": "2026-12-22T14:59:00Z",
+   "visto": "2026-12-22T15:40:30Z"
+  },
+  {
    "id": "899d2d13706a4b35",
-   "titulo": "Recesso Parlamentar começa nesta quarta-feira",
+   "titulo": "Recesso parlamentar começa nesta quarta-feira",
    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
    "fonte": "Agência Brasil — Política",
    "resumo": "Com o começo do recesso parlamentar, a Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027. Composta por 16…",
    "data": "2026-12-22T14:39:00Z",
    "visto": "2026-12-22T14:43:41Z"
+  },
+  {
+   "id": "72085ed6e22c6422",
+   "titulo": "Áudio: Nova lei altera tributação de passagens aéreas e de projetos culturais",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+   "fonte": "Agência Senado",
+   "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro…",
+   "data": "2026-12-22T14:18:49Z",
+   "visto": "2026-12-22T15:40:30Z"
   },
   {
    "id": "163c3eb45a34d2dc",
@@ -58,7 +112,7 @@
   },
   {
    "id": "1da8721285d073b0",
-   "titulo": "Vídeo: Acompanhe ao vivo: sessão não deliberativa – 22/12/26",
+   "titulo": "Vídeo: Sessão não deliberativa – 22/12/26",
    "link": "https://www12.senado.leg.br/noticias/videos/2026/12/acompanhe-ao-vivo-sessao-nao-deliberativa-2013-22-12-26",
    "fonte": "Agência Senado",
    "resumo": "",
