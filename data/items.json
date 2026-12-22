@@ -1,7 +1,25 @@
 {
- "hash": "c1c13eaac6e4da661fd7c15eb465406fbd6d754b",
- "atualizado_em": "2026-12-22T13:53:49Z",
+ "hash": "11251e769dd9f3d3279ba5fa9a018eb46efc5132",
+ "atualizado_em": "2026-12-22T14:43:41Z",
  "items": [
+  {
+   "id": "899d2d13706a4b35",
+   "titulo": "Recesso Parlamentar começa nesta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "Com o começo do recesso parlamentar, a Comissão Representativa do Congresso Nacional começa a atuar oficialmente a partir de amanhã (23) até 1º fevereiro de 2027. Composta por 16…",
+   "data": "2026-12-22T14:39:00Z",
+   "visto": "2026-12-22T14:43:41Z"
+  },
+  {
+   "id": "163c3eb45a34d2dc",
+   "titulo": "Ex-vice-governador propõe pacto pela educação no AM com 5 eixos",
+   "link": "https://amazonasatual.com.br/ex-vice-governador-propoe-pacto-pela-educacao-no-am-com-5-eixos/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Samuel Hanan apresenta propostas ao governador eleito Omar Aziz (PSD) inspirado na criação da UEA (Universidade do Estado do Amazonas)",
+   "data": "2026-12-22T14:11:26Z",
+   "visto": "2026-12-22T14:43:41Z"
+  },
   {
    "id": "29fe74a101bfc853",
    "titulo": "Áudio: CSP aprova atendimento especial a mulheres indígenas vítimas de violência",
@@ -19,6 +37,15 @@
    "resumo": "Gilmar Mendes propôs restringir decisões individuais sobre determinações de outro ministro, mas sugestão foi rejeitada",
    "data": "2026-12-22T13:36:15Z",
    "visto": "2026-12-22T13:53:49Z"
+  },
+  {
+   "id": "9237e55fa88ff696",
+   "titulo": "Presidente do STF diz que buscará consenso sobre restrição a decisões individuais",
+   "link": "https://amazonasatual.com.br/presidente-do-stf-diz-que-buscara-consenso-para-restringir-decisoes-individuais/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Edson Fachin se refere a proposta do ministro Gilmar Mendes para restringir decisões individuais no STF",
+   "data": "2026-12-22T13:30:00Z",
+   "visto": "2026-12-22T14:43:41Z"
   },
   {
    "id": "21b0e2f1f2f33d20",

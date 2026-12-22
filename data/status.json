@@ -1,15 +1,15 @@
 {
  "Amazonas Atual": {
   "ok": true,
-  "itens": 6
+  "itens": 5
  },
  "Agência Brasil — Política": {
   "ok": true,
   "itens": 10
  },
  "Agência Senado": {
-  "ok": true,
-  "itens": 15
+  "ok": false,
+  "erro": "URLError: <urlopen error timed out>"
  },
  "Agência Amazonas (Governo do AM)": {
   "ok": true,
