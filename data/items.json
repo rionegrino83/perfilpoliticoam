@@ -1,7 +1,34 @@
 {
- "hash": "74bc33f7aec2c9681d6b52bd48ea31226fef2cee",
- "atualizado_em": "2026-12-23T13:52:34Z",
+ "hash": "9ddfcad8d23a0875254654e3127dfc2f837546cb",
+ "atualizado_em": "2026-12-23T14:45:01Z",
  "items": [
+  {
+   "id": "611686b10246e505",
+   "titulo": "Áudio: Plenário do Senado vai analisar reforço da educação inclusiva nas escolas",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/plenario-do-senado-vai-analisar-reforco-da-educacao-inclusiva-nas-escolas",
+   "fonte": "Agência Senado",
+   "resumo": "A Comissão de Educação e Cultura (CE) aprovou projeto que reforça a educação inclusiva no planejamento das escolas. O PL 365/2026, do senador Romário (sem partido-RJ), recebeu…",
+   "data": "2026-12-23T14:09:37Z",
+   "visto": "2026-12-23T14:45:01Z"
+  },
+  {
+   "id": "a69cac05337e5fe3",
+   "titulo": "Justiça dá três dias para governo do AM se manifestar sobre IPVA",
+   "link": "https://amazonasatual.com.br/justica-da-tres-dias-para-governo-do-am-se-manifestar-sobre-ipva/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Despacho foi proferido em nova ação de vereador contra o aumento do imposto. Ao menos três ações questionam a aplicação das novas alíquotas",
+   "data": "2026-12-23T14:01:41Z",
+   "visto": "2026-12-23T14:45:01Z"
+  },
+  {
+   "id": "82ac2a7bd5a4303a",
+   "titulo": "Áudio: CSP aprova isenção de taxas para aeronaves estaduais e municipais",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
+   "fonte": "Agência Senado",
+   "resumo": "A Comissão de Segurança Pública (CSP) aprovou, na terça-feira (15), projeto de lei que isenta aeronaves civis de uso público de taxas de pouso, decolagem e uso de infraestrutura…",
+   "data": "2026-12-23T13:55:27Z",
+   "visto": "2026-12-23T14:45:01Z"
+  },
   {
    "id": "9fa68d571be5a203",
    "titulo": "Polícia descobre plano de ataques em Brasília às vésperas da posse de Lula",
@@ -82,6 +109,15 @@
    "resumo": "Relator dos casos de atos golpistas do 8 de janeiro, o ministro aplicou a Lei da Dosimetria para reduzir sentenças",
    "data": "2026-12-23T12:33:47Z",
    "visto": "2026-12-23T12:45:52Z"
+  },
+  {
+   "id": "201ad65ba5900037",
+   "titulo": "Senado suspende resolução do Conanda sobre crianças vítimas de estupro",
+   "link": "https://amazonasatual.com.br/senado-suspende-resolucao-do-conanda-sobre-criancas-vitimas-de-estupro/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A norma tratava de procedimentos para situações previstas em lei, como a interrupção da gravidez decorrente de estupro",
+   "data": "2026-12-23T12:31:00Z",
+   "visto": "2026-12-23T14:45:01Z"
   },
   {
    "id": "9c70b233d3f738af",
