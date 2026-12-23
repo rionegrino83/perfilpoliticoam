@@ -1,7 +1,43 @@
 {
- "hash": "9ddfcad8d23a0875254654e3127dfc2f837546cb",
- "atualizado_em": "2026-12-23T14:45:01Z",
+ "hash": "63aa181557a5ae7cbd92f58af45887bd03a8dbc7",
+ "atualizado_em": "2026-12-23T15:40:48Z",
  "items": [
+  {
+   "id": "ecfa1040bf210029",
+   "titulo": "Áudio: Igualdade salarial no esporte é tema de projeto no Senado",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado recebeu um projeto que prevê igualdade salarial entre mulheres e homens no esporte em todas as modalidades. O PL 6.559/2026, da senadora Soraya Thronicke (PSB-MS), também…",
+   "data": "2026-12-23T15:32:04Z",
+   "visto": "2026-12-23T15:40:48Z"
+  },
+  {
+   "id": "e1b80f751ccc9618",
+   "titulo": "Prefeitura do Rio cobrará taxa de R$ 20 de turista na Semana Santa",
+   "link": "https://amazonasatual.com.br/prefeitura-do-rio-cobrara-taxa-de-r-20-de-turista-na-semana-santa/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Os turistas que moram no exterior terão que pagar R$ 20 por dia de hospedagem ou estadia de curta duração, com o limite de até sete dias",
+   "data": "2026-12-23T15:22:30Z",
+   "visto": "2026-12-23T15:40:48Z"
+  },
+  {
+   "id": "8a4b1c57d1415d90",
+   "titulo": "Áudio: Projeto aumenta pena para crimes cometidos com uso de máscara",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-aumenta-pena-para-crimes-cometidos-com-uso-de-mascara",
+   "fonte": "Agência Senado",
+   "resumo": "Um projeto de lei aprovado pela Câmara dos Deputados (PL 6147/2026) cria uma nova circunstância que aumenta a punição de crimes com emprego de violência ou grave ameaça ou se o…",
+   "data": "2026-12-23T15:17:03Z",
+   "visto": "2026-12-23T15:40:48Z"
+  },
+  {
+   "id": "427eb08ef84ad36e",
+   "titulo": "Superlua nesta quarta será a maior desde 2019, afirmam astrônomos",
+   "link": "https://amazonasatual.com.br/superlua-nesta-quarta-sera-a-maior-desde-2019-afirmam-astronomos/",
+   "fonte": "Amazonas Atual",
+   "resumo": "O fenômeno perigeu ocorre em função da órbita da Lula ao redor da Terra, que é elíptica, e causa aproximação e distanciamento",
+   "data": "2026-12-23T15:11:11Z",
+   "visto": "2026-12-23T15:40:48Z"
+  },
   {
    "id": "611686b10246e505",
    "titulo": "Áudio: Plenário do Senado vai analisar reforço da educação inclusiva nas escolas",
