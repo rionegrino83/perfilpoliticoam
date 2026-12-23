@@ -1,7 +1,61 @@
 {
- "hash": "50a0a1a695911a07e878effd76a36e3270b65c55",
- "atualizado_em": "2026-12-23T19:40:51Z",
+ "hash": "a684177bb841f4e6905a8d207a23f81fc4f7310a",
+ "atualizado_em": "2026-12-23T20:31:20Z",
  "items": [
+  {
+   "id": "5d4021bf69fb4e71",
+   "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de…",
+   "data": "2026-12-23T20:19:00Z",
+   "visto": "2026-12-23T20:31:20Z"
+  },
+  {
+   "id": "20d25f4f8561e06b",
+   "titulo": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacias-hidrograficas",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada nesta quarta-feira (23), no Diário oficial da União, a Lei 15.590, de 2026, que abre crédito suplementar de R$ 3,15 milhões para a Agência Nacional de Águas e…",
+   "data": "2026-12-23T20:06:48Z",
+   "visto": "2026-12-23T20:31:20Z"
+  },
+  {
+   "id": "5582f88f0d9ad37d",
+   "titulo": "Decano do STF afirma que senador eleito faz ‘discurso farsesco de perseguição’",
+   "link": "https://amazonasatual.com.br/decano-do-stf-afirma-que-senador-eleito-faz-discurso-farsesco-de-perseguicao/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Ministro Gilmar Mendes disse que é irônico que as mesmas pessoas que distorcem a lei para punir desafetos usem a cantilena da perseguição",
+   "data": "2026-12-23T20:05:36Z",
+   "visto": "2026-12-23T20:31:20Z"
+  },
+  {
+   "id": "1d7c6d573acb0008",
+   "titulo": "Presidente Lula definiu 18 ministros para o governo do quarto mandato",
+   "link": "https://amazonasatual.com.br/presidente-lula-definiu-18-ministros-para-o-governo-do-quarto-mandato/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Senador Camilo Santana será ministro da Casa Civil. Saiba quem sãos os outros assessores do presidente Luiz Inácio Lula da Silva",
+   "data": "2026-12-23T20:00:00Z",
+   "visto": "2026-12-23T20:31:20Z"
+  },
+  {
+   "id": "38d045911109ba6d",
+   "titulo": "O Senado em 2026",
+   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/o-senado-em-2026",
+   "fonte": "Agência Senado",
+   "resumo": "",
+   "data": "2026-12-23T19:59:26Z",
+   "visto": "2026-12-23T20:31:20Z"
+  },
+  {
+   "id": "122b73fa720cd5f9",
+   "titulo": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada, em edição extra do Diário Oficial da União desta quarta-feira (23), a Lei 15.594, que libera R$ 223 mil para despesas do Conselho Nacional do Ministério Público…",
+   "data": "2026-12-23T19:54:46Z",
+   "visto": "2026-12-23T20:31:20Z"
+  },
   {
    "id": "f8b21cdbb806b9c8",
    "titulo": "Lei destina R$ 2,22 milhões para Tribunal de Justiça do Distrito Federal e dos Territórios",
@@ -10,6 +64,15 @@
    "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera R$ 2,28 milhões para órgãos do Judiciário (Lei 15.592). Desse total, R$ 2,22 milhões (97%) serão…",
    "data": "2026-12-23T19:30:01Z",
    "visto": "2026-12-23T19:40:51Z"
+  },
+  {
+   "id": "e0cc4bb82e8303f2",
+   "titulo": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera R$ 2,28 milhões para órgãos do Judiciário (Lei 15.592). Desse total, R$ 2,22 milhões (97%) serão…",
+   "data": "2026-12-23T19:30:01Z",
+   "visto": "2026-12-23T20:31:20Z"
   },
   {
    "id": "76f4c3c6e5bd4cf2",
@@ -37,6 +100,15 @@
    "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera cerca de R$ 4,2 milhões para a Justiça do Trabalho e para a Justiça Eleitoral (Lei 15.591, de…",
    "data": "2026-12-23T19:02:50Z",
    "visto": "2026-12-23T19:40:51Z"
+  },
+  {
+   "id": "8648b388c8a2a8ac",
+   "titulo": "TRT do Paraná receberá R$ 3,9 milhões para aquisição de terreno",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/trt-do-parana-recebera-r-3-9-milhoes-para-aquisicao-de-terreno",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera cerca de R$ 4,2 milhões para a Justiça do Trabalho e para a Justiça Eleitoral (Lei 15.591, de…",
+   "data": "2026-12-23T19:02:50Z",
+   "visto": "2026-12-23T20:31:20Z"
   },
   {
    "id": "c80e07f15a9c37bc",
@@ -1278,78 +1350,6 @@
    "fonte": "Agência Senado",
    "resumo": "",
    "data": "2026-12-18T18:54:05Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "f56f0ccc18838cc0",
-   "titulo": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-   "fonte": "Agência Brasil — Política",
-   "resumo": "A categoria dos catadores de materiais recicláveis se reuniu para a tradicional comemoração de Natal nesta sexta-feira (18) em São Paulo. Compareceram o presidente Luiz Inácio…",
-   "data": "2026-12-18T18:43:00Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "f60789eba89078cb",
-   "titulo": "Boletim médico informa que estado de saúde de Sarney é estável",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel",
-   "fonte": "Agência Brasil — Política",
-   "resumo": "O ex-presidente José Sarney está clinicamente estável na unidade de terapia intensiva do Hospital Sírio-Libanês, que divulgou na tarde desta sexta-feira (18) o primeiro boletim…",
-   "data": "2026-12-18T18:36:00Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "2e17f713d7a449f0",
-   "titulo": "Áudio: Projeto facilita reconhecimento de diplomas de mestrado e doutorado do exterior",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-facilita-reconhecimento-de-diplomas-de-mestrado-e-doutorado-do-exterior",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado…",
-   "data": "2026-12-18T17:02:09Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "39e14dbef17c1137",
-   "titulo": "Vídeo: Senado Aprova: Desenrola para MEIs",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-desenrola-para-meis",
-   "fonte": "Agência Senado",
-   "resumo": "O Senado aprovou nesta semana a medida provisória que criou a terceira fase do programa Desenrola, que permite a compra de dívidas pelo governo federal para renegociação dos…",
-   "data": "2026-12-18T16:56:27Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "3fae85a680ab93c2",
-   "titulo": "Áudio: Projeto reconhece Festa do Bom Jesus dos Navegantes como manifestação da cultural nacional",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-reconhece-festa-do-bom-jesus-dos-navegantes-como-manifestacao-da-cultural-nacional",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Educação e Cultura do Senado (CE) aprovou neste mês o projeto de lei que reconhece a Romaria e Festa do Bom Jesus dos Navegantes, que acontece em janeiro, como…",
-   "data": "2026-12-18T16:36:54Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "9bd3b0ae1132b76a",
-   "titulo": "Áudio: Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/penas-para-crimes-envolvendo-falsa-doenca-podem-ter-penas-aumentadas",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Segurança Pública aprovou nesta terça-feira (15) o projeto de lei que aumenta penas para roubo, lesão corporal grave decorrente do roubo, latrocínio e estelionato…",
-   "data": "2026-12-18T16:29:05Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "0e61a45254432af9",
-   "titulo": "Uso de carros voadores no transporte urbano avança no Senado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) substitutivo (texto alternativo) à proposta que estabelece normas para o uso de aeronaves elétricas de decolagem e…",
-   "data": "2026-12-18T16:21:20Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "cc1d636984a3c343",
-   "titulo": "Áudio: Comissão recomenda medidas sobre desaparecimento de crianças no Maranhão",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-recomenda-medidas-sobre-desaparecimento-de-criancas-no-maranhao",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Direitos Humanos (CDH) aprovou relatório da senadora Damares Alves (Republicanos-DF) sobre o desaparecimento de Ágatha Isabelly Reis Lago e Allan Michael Reis Lago…",
-   "data": "2026-12-18T16:20:46Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
