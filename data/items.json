@@ -1,7 +1,61 @@
 {
- "hash": "3b62d51c243c02e384c2d1d29afb756c77f66407",
- "atualizado_em": "2026-12-23T12:45:52Z",
+ "hash": "74bc33f7aec2c9681d6b52bd48ea31226fef2cee",
+ "atualizado_em": "2026-12-23T13:52:34Z",
  "items": [
+  {
+   "id": "9fa68d571be5a203",
+   "titulo": "Polícia descobre plano de ataques em Brasília às vésperas da posse de Lula",
+   "link": "https://amazonasatual.com.br/policia-descobre-plano-de-ataques-em-brasilia-as-vesperas-da-posse-de-lula/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Entre os locais alvos dos ataques estão o Congresso Nacional, o Palácio do Planalto, o aeroporto e o metrô de Brasília",
+   "data": "2026-12-23T13:47:58Z",
+   "visto": "2026-12-23T13:52:34Z"
+  },
+  {
+   "id": "657e0501e6450755",
+   "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+   "fonte": "Agência Senado",
+   "resumo": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do…",
+   "data": "2026-12-23T13:39:55Z",
+   "visto": "2026-12-23T13:52:34Z"
+  },
+  {
+   "id": "0e7319305a936328",
+   "titulo": "Lula tem maior aprovação no Piauí e a menor em Roraima e Santa Catarina",
+   "link": "https://amazonasatual.com.br/lula-tem-maior-aprovacao-no-piaui-e-a-menor-em-roraima-e-santa-catarina/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A Quaest realizou 25.786 entrevistas nas 27 unidades da federação, de 16 a 20 de dezembro de 2026 sobre o governo Lula",
+   "data": "2026-12-23T13:33:50Z",
+   "visto": "2026-12-23T13:52:34Z"
+  },
+  {
+   "id": "f1913eb913e3368a",
+   "titulo": "Governo vai instalar supercomputador de IA de R$ 1 bilhão em Macaíba",
+   "link": "https://amazonasatual.com.br/governo-vai-instalar-supercomputador-de-ia-de-r-1-bilhao-em-macaiba/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A supermáquina de inteligência artificial atenderá todo o país e será uma das dez maiores do mundo",
+   "data": "2026-12-23T13:28:14Z",
+   "visto": "2026-12-23T13:52:34Z"
+  },
+  {
+   "id": "ed739686604f6e75",
+   "titulo": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
+   "fonte": "Agência Senado",
+   "resumo": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais…",
+   "data": "2026-12-23T13:20:21Z",
+   "visto": "2026-12-23T13:52:34Z"
+  },
+  {
+   "id": "2c652e5ed2dfa036",
+   "titulo": "STF decidirá se uma contribuição ao INSS garante salário-maternidade",
+   "link": "https://amazonasatual.com.br/stf-decidira-se-uma-contribuicao-ao-inss-garante-salario-maternidade/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Análise é de ação em que o INSS negou a concessão do salário-maternidade e alegou tentativa de burla do sistema previdenciário",
+   "data": "2026-12-23T13:04:39Z",
+   "visto": "2026-12-23T13:52:34Z"
+  },
   {
    "id": "1a44a0ef66e98c31",
    "titulo": "Seis políticos podem ter a candidatura anulada; eles são réus na Justiça Eleitoral",
@@ -28,6 +82,15 @@
    "resumo": "Relator dos casos de atos golpistas do 8 de janeiro, o ministro aplicou a Lei da Dosimetria para reduzir sentenças",
    "data": "2026-12-23T12:33:47Z",
    "visto": "2026-12-23T12:45:52Z"
+  },
+  {
+   "id": "9c70b233d3f738af",
+   "titulo": "Lula e Alckmin pedem ao TSE fim de ação de Flávio sobre abuso de poder político",
+   "link": "https://amazonasatual.com.br/lula-e-alckmin-pedem-ao-tse-fim-de-acao-de-flavio-sobre-abuso-de-poder-politico/",
+   "fonte": "Amazonas Atual",
+   "resumo": "O senador, que está fugido nos EUA, acusa o presidente e o vice reeleitos de usar estrutura do governo na campanha",
+   "data": "2026-12-23T12:07:00Z",
+   "visto": "2026-12-23T13:52:34Z"
   },
   {
    "id": "c06ba6ed4742b9b2",
