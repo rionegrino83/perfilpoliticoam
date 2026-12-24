@@ -4,7 +4,7 @@
 <link>https://perfilpoliticoam.com.br/</link>
 <description>Painel automático de política do Amazonas e política nacional: títulos, resumos curtos e link direto para a fonte original.</description>
 <language>pt-BR</language>
-<lastBuildDate>Thu, 24 Dec 2026 15:40:30 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:40:06 +0000</lastBuildDate>
 <atom:link href="https://perfilpoliticoam.com.br/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Governo define regras do Propag para Estados quitarem dívidas</title>
@@ -28,6 +28,14 @@
 <guid isPermaLink="true">https://amazonasatual.com.br/sefaz-alega-corte-de-gasto-e-suspende-sorteios-da-nota-fiscal-amazonense/</guid>
 <pubDate>Thu, 24 Dec 2026 14:26:06 +0000</pubDate>
 <description>Medida tem efeitos retroativos a 5 de dezembro e integra as ações de contenção de despesas do Governo do Amazonas</description>
+<source url="https://amazonasatual.com.br">Amazonas Atual</source>
+</item>
+<item>
+<title>Receita Federal coleta sugestões sobre aplicação da CBS</title>
+<link>https://amazonasatual.com.br/receita-federal-coleta-sugestoes-sobre-aplicacao-da-cbs/</link>
+<guid isPermaLink="true">https://amazonasatual.com.br/receita-federal-coleta-sugestoes-sobre-aplicacao-da-cbs/</guid>
+<pubDate>Thu, 24 Dec 2026 12:45:00 +0000</pubDate>
+<description>A iniciativa é para dar maior segurança jurídica à implementação da Reforma Tributária, que foi adiada para 1º de março</description>
 <source url="https://amazonasatual.com.br">Amazonas Atual</source>
 </item>
 <item>
@@ -396,14 +404,6 @@
 <guid isPermaLink="true">https://www12.senado.leg.br/noticias/audios/2026/12/davi-encaminha-ao-planalto-oficio-sobre-veto-europeu-a-carne-brasileira</guid>
 <pubDate>Tue, 22 Dec 2026 19:07:17 +0000</pubDate>
 <description>O presidente Davi Alcolumbre informou em Plenário, na segunda-feira (21), que encaminhou à Casa Civil da Presidência da República um ofício da senadora Tereza Cristina (PP-MS). O…</description>
-<source url="https://www12.senado.leg.br/noticias">Agência Senado</source>
-</item>
-<item>
-<title>Áudio: Congresso vai analisar autorização de empréstimo de R$ 3 bilhões ao BRB</title>
-<link>https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb</link>
-<guid isPermaLink="true">https://www12.senado.leg.br/noticias/audios/2026/12/congresso-vai-analisar-autorizacao-de-emprestimo-de-r-3-bilhoes-ao-brb</guid>
-<pubDate>Tue, 22 Dec 2026 19:07:02 +0000</pubDate>
-<description>A Presidência da República editou no sábado uma medida provisória — a MP 1.408/2026 — que autoriza a Caixa Econômica Federal a emprestar R$ 3 bilhões ao Banco de Brasília (BRB)…</description>
 <source url="https://www12.senado.leg.br/noticias">Agência Senado</source>
 </item>
 </channel></rss>

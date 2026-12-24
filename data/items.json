@@ -1,6 +1,6 @@
 {
- "hash": "258cbfdc50fb71ae2eb84f037fd3b8b94a21950e",
- "atualizado_em": "2026-12-24T15:40:30Z",
+ "hash": "931c3ae9e1357fd6cf30487d0ceb81f6501094e0",
+ "atualizado_em": "2026-12-24T16:40:06Z",
  "items": [
   {
    "id": "140e45e78715008b",
@@ -28,6 +28,15 @@
    "resumo": "Medida tem efeitos retroativos a 5 de dezembro e integra as ações de contenção de despesas do Governo do Amazonas",
    "data": "2026-12-24T14:26:06Z",
    "visto": "2026-12-24T14:42:36Z"
+  },
+  {
+   "id": "999a93a327c205c1",
+   "titulo": "Receita Federal coleta sugestões sobre aplicação da CBS",
+   "link": "https://amazonasatual.com.br/receita-federal-coleta-sugestoes-sobre-aplicacao-da-cbs/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A iniciativa é para dar maior segurança jurídica à implementação da Reforma Tributária, que foi adiada para 1º de março",
+   "data": "2026-12-24T12:45:00Z",
+   "visto": "2026-12-24T16:40:06Z"
   },
   {
    "id": "1687b2ee6da05150",
@@ -1341,15 +1350,6 @@
    "fonte": "Amazonas Atual",
    "resumo": "Governo dos EUA apresentou projeto de US$ 1 trilhão para a defesa, mas não houve consenso entre os senadores",
    "data": "2026-12-20T12:20:00Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "effb0b47bc33ac7a",
-   "titulo": "Intolerância cresce no Brasil e gera violência política, de gênero e religiosa",
-   "link": "https://amazonasatual.com.br/intolerancia-cresce-no-brasil-e-gera-violencia-politica-de-genero-e-religiosa/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Especialistas citam racismo, preconceito e o uso da religião como violência para conquista de poder e legetimação de classes dominantes",
-   "data": "2026-12-20T12:05:14Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
