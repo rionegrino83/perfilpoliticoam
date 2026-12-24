@@ -1,7 +1,16 @@
 {
- "hash": "415ab9ec800aaee9f80c76927c4ec80fe613080f",
- "atualizado_em": "2026-12-24T01:38:38Z",
+ "hash": "4c5e01e00c16c6f41bb81ac3ca374693b3842f7b",
+ "atualizado_em": "2026-12-24T12:45:15Z",
  "items": [
+  {
+   "id": "1687b2ee6da05150",
+   "titulo": "Prefeitura de Borba cancela show de sertanejo que custaria R$ 800 mil",
+   "link": "https://amazonasatual.com.br/prefeitura-de-borba-cancela-show-de-sertanejo-que-custaria-r-800-mil/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Cancelamento ocorreu no mesmo dia em que o MPAM recomendou a suspensão do show de Murilo Huff",
+   "data": "2026-12-24T11:44:17Z",
+   "visto": "2026-12-24T12:45:15Z"
+  },
   {
    "id": "ce6503070f1f1465",
    "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
@@ -1341,15 +1350,6 @@
    "fonte": "Agência Senado",
    "resumo": "Senadores defenderam nesta sexta-feira (18) a criação de instrumentos legislativos que ajudem a construir um ambiente favorável para que a tecnologia possa avançar, gerar…",
    "data": "2026-12-18T20:27:34Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "e3ff253f0a4852da",
-   "titulo": "Áudio: Definidos integrantes da Comissão Representativa do Congresso Nacional",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/definidos-integrantes-da-comissao-representativa-do-congresso-nacional",
-   "fonte": "Agência Senado",
-   "resumo": "O Senado fez a escolha dos parlamentares que integrarão a Comissão Representativa do Congresso Nacional. Formada por 7 senadores e 16 deputados, a comissão tem como principal…",
-   "data": "2026-12-18T20:07:07Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
