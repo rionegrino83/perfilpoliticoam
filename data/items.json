@@ -1,7 +1,25 @@
 {
- "hash": "4c5e01e00c16c6f41bb81ac3ca374693b3842f7b",
- "atualizado_em": "2026-12-24T12:45:15Z",
+ "hash": "a7473bfa21b45a29033f6817ca24fa5510dfe105",
+ "atualizado_em": "2026-12-24T14:42:36Z",
  "items": [
+  {
+   "id": "ec6134087afbee5a",
+   "titulo": "Governo registra primeiro bioherbicida para uso na agricultura",
+   "link": "https://amazonasatual.com.br/governo-registra-primeiro-bioherbicida-para-uso-na-agricultura/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Em 2025, os herbicidas representaram 46,5% do total de ingredientes ativos comercializados no Brasil",
+   "data": "2026-12-24T14:38:26Z",
+   "visto": "2026-12-24T14:42:36Z"
+  },
+  {
+   "id": "be72c53f15534328",
+   "titulo": "Sefaz alega corte de gasto e suspende sorteios da Nota Fiscal Amazonense",
+   "link": "https://amazonasatual.com.br/sefaz-alega-corte-de-gasto-e-suspende-sorteios-da-nota-fiscal-amazonense/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Medida tem efeitos retroativos a 5 de dezembro e integra as ações de contenção de despesas do Governo do Amazonas",
+   "data": "2026-12-24T14:26:06Z",
+   "visto": "2026-12-24T14:42:36Z"
+  },
   {
    "id": "1687b2ee6da05150",
    "titulo": "Prefeitura de Borba cancela show de sertanejo que custaria R$ 800 mil",
@@ -1332,24 +1350,6 @@
    "fonte": "Agência Brasil — Política",
    "resumo": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7…",
    "data": "2026-12-19T01:59:00Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "777fa12f58e4e0b8",
-   "titulo": "Novo Enamed testa os limites da formação de médicos",
-   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/novo-enamed-testa-os-limites-da-formacao-de-medicos",
-   "fonte": "Agência Senado",
-   "resumo": "",
-   "data": "2026-12-18T21:39:45Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "8626ffa52b265a97",
-   "titulo": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
-   "fonte": "Agência Senado",
-   "resumo": "Senadores defenderam nesta sexta-feira (18) a criação de instrumentos legislativos que ajudem a construir um ambiente favorável para que a tecnologia possa avançar, gerar…",
-   "data": "2026-12-18T20:27:34Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
