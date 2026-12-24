@@ -1,7 +1,25 @@
 {
- "hash": "85ef887d9b1d4cb71ddca7d5a609466f5d0364c5",
- "atualizado_em": "2026-12-23T23:07:28Z",
+ "hash": "415ab9ec800aaee9f80c76927c4ec80fe613080f",
+ "atualizado_em": "2026-12-24T01:38:38Z",
  "items": [
+  {
+   "id": "ce6503070f1f1465",
+   "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O Congresso Nacional promulgou, nesta quarta-feira (23), Decreto Legislativo que suspende resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) sobre o…",
+   "data": "2026-12-24T00:38:00Z",
+   "visto": "2026-12-24T01:38:38Z"
+  },
+  {
+   "id": "38c02d189c1f615d",
+   "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "Por 17 votos a 7, a Câmara Legislativa do Distrito Federal (CLDF) aprovou, nesta quarta-feira (23), em primeiro turno, o projeto de lei que autoriza a criação de uma empresa…",
+   "data": "2026-12-24T00:09:00Z",
+   "visto": "2026-12-24T01:38:38Z"
+  },
   {
    "id": "35af64b29e362935",
    "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
@@ -1332,24 +1350,6 @@
    "fonte": "Agência Senado",
    "resumo": "O Senado fez a escolha dos parlamentares que integrarão a Comissão Representativa do Congresso Nacional. Formada por 7 senadores e 16 deputados, a comissão tem como principal…",
    "data": "2026-12-18T20:07:07Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "b51b5d78630d23a6",
-   "titulo": "Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras'",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
-   "fonte": "Agência Senado",
-   "resumo": "A suspensão da importação de insumos usados na manipulação de medicamentos para emagrecimento foi criticada por senadores nesta sexta-feira (18). Eles argumentaram que a medida…",
-   "data": "2026-12-18T19:58:33Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "c951a036e8b54d4b",
-   "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-   "fonte": "Agência Brasil — Política",
-   "resumo": "Indicado pelo presidente da República, Luiz Inácio Lula da Silva, para comandar o Ministério da Segurança Pública a partir de 2027, o vice-presidente Geraldo Alckmin sinalizou a…",
-   "data": "2026-12-18T19:45:00Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
