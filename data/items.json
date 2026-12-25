@@ -1,7 +1,25 @@
 {
- "hash": "0d3677dcf2fca6b0a6ba5d4243967e3fc74347e1",
- "atualizado_em": "2026-12-25T13:47:29Z",
+ "hash": "b996313189a1eab1b7c981d609401c0a33dac49d",
+ "atualizado_em": "2026-12-25T15:36:40Z",
  "items": [
+  {
+   "id": "076c37666a341b99",
+   "titulo": "Presidente do STF cobra Câmara de Itapiranga sobre eleição suspensa",
+   "link": "https://amazonasatual.com.br/presidente-do-stf-cobra-camara-de-itapiranga-sobre-eleicao-suspensa/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Presidente do STF também solicitou informações ao TJAM sobre as decisões judiciais que envolvem a sucessão no Legislativo municipal",
+   "data": "2026-12-25T15:12:27Z",
+   "visto": "2026-12-25T15:36:40Z"
+  },
+  {
+   "id": "a033a4001fd29a83",
+   "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada…",
+   "data": "2026-12-25T15:01:00Z",
+   "visto": "2026-12-25T15:36:40Z"
+  },
   {
    "id": "e8abd459a5fb6c3a",
    "titulo": "Casa de Governo de apoio a yanomamis é mantida até 2030",
@@ -1332,24 +1350,6 @@
    "fonte": "Amazonas Atual",
    "resumo": "Ana Elisa Santos Silva, eleita deputada federal por Minas, é alvo de discurso de ódio e ameaças",
    "data": "2026-12-20T15:53:06Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "f77e3326b8cc5b5b",
-   "titulo": "Repórter do SBT é furtada durante transmissão ao vivo no Rio",
-   "link": "https://amazonasatual.com.br/reporter-do-sbt-e-furtada-durante-transmissao-ao-vivo-no-rio/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Um motociclista se aproxima e toma o celular da repórter Bruna Carvalho. Polícia identificou o homem",
-   "data": "2026-12-20T15:32:01Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "a5dec49980733f4d",
-   "titulo": "Lula lamenta que empresários tenham acionado STF para barrar fim da escala 6×1",
-   "link": "https://amazonasatual.com.br/lula-lamenta-que-empresarios-tenham-acionado-stf-para-barrar-fim-da-escala-6x1/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Presidente Luiz Inácio Lula da Silva se manifestou neste domingo dobre o início da nova jornada de trabalho, de 5x2",
-   "data": "2026-12-20T15:18:25Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
