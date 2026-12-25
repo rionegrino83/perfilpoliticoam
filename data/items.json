@@ -1,7 +1,16 @@
 {
- "hash": "857bdcb0c349a6207ec3bf2b74309680e985cb70",
- "atualizado_em": "2026-12-24T20:31:46Z",
+ "hash": "ec8fe96f21794ea8b188e064db9adfb1a07cc8eb",
+ "atualizado_em": "2026-12-25T00:57:50Z",
  "items": [
+  {
+   "id": "55572a0867111a14",
+   "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e…",
+   "data": "2026-12-25T00:25:00Z",
+   "visto": "2026-12-25T00:57:50Z"
+  },
   {
    "id": "e7bb766206caf458",
    "titulo": "Ex-ministro de Bolsonaro ampliou atuação em empresa suspeita, diz PF",
@@ -1341,15 +1350,6 @@
    "fonte": "Amazonas Atual",
    "resumo": "A aplicação da dosimetria é prioritária para condenados presos e aqueles com as menores penas, informou o gabinete de Alexandre de Moraes",
    "data": "2026-12-20T13:15:43Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "cbb8cc6528b8b952",
-   "titulo": "Governo aceita adiar início da reforma tributária para março de 2027",
-   "link": "https://amazonasatual.com.br/governo-aceita-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
-   "fonte": "Amazonas Atual",
-   "resumo": "O Ministério da Fazenda concordou com entidades empresariais que reivindicam o adiamento das mudanças na cobrança de impostos",
-   "data": "2026-12-20T13:05:32Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]

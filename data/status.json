@@ -17,6 +17,6 @@
  },
  "Assembleia Legislativa do Amazonas": {
   "ok": false,
-  "erro": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  "erro": "URLError: <urlopen error timed out>"
  }
 }
