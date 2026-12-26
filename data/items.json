@@ -1,7 +1,16 @@
 {
- "hash": "b996313189a1eab1b7c981d609401c0a33dac49d",
- "atualizado_em": "2026-12-25T15:36:40Z",
+ "hash": "f7dbd1d044d63907fae8f231710c949a4067356c",
+ "atualizado_em": "2026-12-26T00:54:29Z",
  "items": [
+  {
+   "id": "645d8c9f6ccd2433",
+   "titulo": "Morre Gabriel Andrade, uma das referências do jornalismo amazonense",
+   "link": "https://amazonasatual.com.br/morre-gabriel-andrade-uma-das-referencias-do-jornalismo-amazonense/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Jornalista Gabriel Andrade tinha 76 anos de idade e estava internado em clínica de Manaus. Ele também foi vereador",
+   "data": "2026-12-25T23:58:38Z",
+   "visto": "2026-12-26T00:54:29Z"
+  },
   {
    "id": "076c37666a341b99",
    "titulo": "Presidente do STF cobra Câmara de Itapiranga sobre eleição suspensa",
@@ -1341,15 +1350,6 @@
    "fonte": "Agência Brasil — Política",
    "resumo": "O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de…",
    "data": "2026-12-20T16:36:00Z",
-   "visto": "2026-12-21T00:19:44Z"
-  },
-  {
-   "id": "aed3e284f5eb529a",
-   "titulo": "MPF processa influenciador por discurso de ódio contra deputada eleita",
-   "link": "https://amazonasatual.com.br/mpf-processa-influenciador-por-discurso-de-odio-contra-deputada-eleita/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ana Elisa Santos Silva, eleita deputada federal por Minas, é alvo de discurso de ódio e ameaças",
-   "data": "2026-12-20T15:53:06Z",
    "visto": "2026-12-21T00:19:44Z"
   }
  ]
