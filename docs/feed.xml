@@ -4,8 +4,16 @@
 <link>https://perfilpoliticoam.com.br/</link>
 <description>Painel automático de política do Amazonas e política nacional: títulos, resumos curtos e link direto para a fonte original.</description>
 <language>pt-BR</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:54:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 13:38:49 +0000</lastBuildDate>
 <atom:link href="https://perfilpoliticoam.com.br/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>TRE-AM mantém multa de R$ 10 mil à deputada Brena Dianná</title>
+<link>https://amazonasatual.com.br/tre-am-mantem-multa-de-r-10-mil-a-deputada-brena-dianna/</link>
+<guid isPermaLink="true">https://amazonasatual.com.br/tre-am-mantem-multa-de-r-10-mil-a-deputada-brena-dianna/</guid>
+<pubDate>Sat, 26 Dec 2026 13:22:12 +0000</pubDate>
+<description>A multa é por propaganda eleitoral antecipada nas eleições municipais de 2024, quando a Dianná disputou a Prefeitura de Parintins</description>
+<source url="https://amazonasatual.com.br">Amazonas Atual</source>
+</item>
 <item>
 <title>Morre Gabriel Andrade, uma das referências do jornalismo amazonense</title>
 <link>https://amazonasatual.com.br/morre-gabriel-andrade-uma-das-referencias-do-jornalismo-amazonense/</link>
@@ -397,13 +405,5 @@
 <pubDate>Wed, 23 Dec 2026 13:20:21 +0000</pubDate>
 <description>Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais…</description>
 <source url="https://www12.senado.leg.br/noticias">Agência Senado</source>
-</item>
-<item>
-<title>STF decidirá se uma contribuição ao INSS garante salário-maternidade</title>
-<link>https://amazonasatual.com.br/stf-decidira-se-uma-contribuicao-ao-inss-garante-salario-maternidade/</link>
-<guid isPermaLink="true">https://amazonasatual.com.br/stf-decidira-se-uma-contribuicao-ao-inss-garante-salario-maternidade/</guid>
-<pubDate>Wed, 23 Dec 2026 13:04:39 +0000</pubDate>
-<description>Análise é de ação em que o INSS negou a concessão do salário-maternidade e alegou tentativa de burla do sistema previdenciário</description>
-<source url="https://amazonasatual.com.br">Amazonas Atual</source>
 </item>
 </channel></rss>
