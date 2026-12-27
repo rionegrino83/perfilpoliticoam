@@ -1,7 +1,16 @@
 {
- "hash": "0669afbb30efc9ae9d6803b1b7934dbd577a10d4",
- "atualizado_em": "2026-12-27T14:27:49Z",
+ "hash": "67ff932b0496a5c4f064c6f1565227c049425b76",
+ "atualizado_em": "2026-12-27T15:03:22Z",
  "items": [
+  {
+   "id": "f8afcaebbe1f15a2",
+   "titulo": "Caso Master: Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais",
+   "link": "https://amazonasatual.com.br/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Presidente do STF prometeu prometeu pautar o caso do Banco Master para análise do plenário entre os meses de fevereiro e março de 2027",
+   "data": "2026-12-27T14:41:07Z",
+   "visto": "2026-12-27T15:03:22Z"
+  },
   {
    "id": "50c0e959043d8b4a",
    "titulo": "Vereadora diz que demitiu chefe de gabinete preso por tentativa de feminicídio",
@@ -1342,15 +1351,6 @@
    "resumo": "Presidente Lula anunciou novo chanceler do Itamaraty e manutenção dos ministros da Saúde, Gestão, Cultura e Trabalho",
    "data": "2026-12-21T13:21:05Z",
    "visto": "2026-12-21T13:54:14Z"
-  },
-  {
-   "id": "431ee999d3dcf937",
-   "titulo": "Governo federal estabelece plano para proteger depósitos no BRB",
-   "link": "https://amazonasatual.com.br/governo-federal-estabelece-plano-para-proteger-depositos-no-brb/",
-   "fonte": "Amazonas Atual",
-   "resumo": "O banco público, fundado em 1964, enfrenta sua maior crise institucional, devido a perdas bilionárias em operações irregulares",
-   "data": "2026-12-21T12:47:40Z",
-   "visto": "2026-12-21T12:47:50Z"
   }
  ]
 }
