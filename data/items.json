@@ -1,7 +1,16 @@
 {
- "hash": "67ff932b0496a5c4f064c6f1565227c049425b76",
- "atualizado_em": "2026-12-27T15:03:22Z",
+ "hash": "bb123aed2f80e4217fadd63c8ebef3543b5db1f7",
+ "atualizado_em": "2026-12-27T15:59:31Z",
  "items": [
+  {
+   "id": "7726db33c4b26a2c",
+   "titulo": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+   "fonte": "Agência Senado",
+   "resumo": "A Secretaria de Relações Públicas do Senado realizou, na manhã deste domingo (27), no Congresso Nacional, o ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do…",
+   "data": "2026-12-27T15:30:00Z",
+   "visto": "2026-12-27T15:59:31Z"
+  },
   {
    "id": "f8afcaebbe1f15a2",
    "titulo": "Caso Master: Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais",
@@ -1342,15 +1351,6 @@
    "resumo": "Ministro Edson Fachin quer acabar com emissão de ordens conflitantes de ministros que anulam decisões uns dos outros",
    "data": "2026-12-21T13:28:00Z",
    "visto": "2026-12-21T14:45:33Z"
-  },
-  {
-   "id": "37e0ea45b6ad3648",
-   "titulo": "Lula mantém Esther, Padilha, Margareth e Marinho, mas substitui Mauro Vieira",
-   "link": "https://amazonasatual.com.br/lula-mantem-esther-padilha-margarerh-e-marinho-mas-substitui-mauro-vieira/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Presidente Lula anunciou novo chanceler do Itamaraty e manutenção dos ministros da Saúde, Gestão, Cultura e Trabalho",
-   "data": "2026-12-21T13:21:05Z",
-   "visto": "2026-12-21T13:54:14Z"
   }
  ]
 }
