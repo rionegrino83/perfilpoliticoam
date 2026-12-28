@@ -1,7 +1,34 @@
 {
- "hash": "93ffd9a10c8e142cf7921db9aa4f02c8c4e29ac0",
- "atualizado_em": "2026-12-28T17:41:11Z",
+ "hash": "fc7baf5487957d5d228bb821a27ba35868cf17aa",
+ "atualizado_em": "2026-12-28T18:41:04Z",
  "items": [
+  {
+   "id": "5b90e8091de17203",
+   "titulo": "Amazonas tem 3.549 escolas públicas com internet de alta velocidade",
+   "link": "https://amazonasatual.com.br/amazonas-tem-3-549-escolas-publicas-com-internet-de-alta-velocidade/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A instalação de internet em escolas do Amazonas faz parte da Estratégia Nacional Escolas Conectadas, do governo federal",
+   "data": "2026-12-28T18:11:29Z",
+   "visto": "2026-12-28T18:41:04Z"
+  },
+  {
+   "id": "e82997d7be360b41",
+   "titulo": "Senadores pregam diálogo após ataque dos EUA a Cuba",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
+   "fonte": "Agência Senado",
+   "resumo": "Diante do ataque aéreo dos Estados Unidos à Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS)…",
+   "data": "2026-12-28T17:41:08Z",
+   "visto": "2026-12-28T18:41:04Z"
+  },
+  {
+   "id": "bd5f17af2b4c8b24",
+   "titulo": "Áudio: CCT analisa projeto de combate à violência digital contra mulheres",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
+   "fonte": "Agência Senado",
+   "resumo": "Aguarda votação na Comissão de Ciência e Tecnologia do Senado (CCT) um projeto de lei que tem o objetivo de combater a violência contra meninas e mulheres na internet (PL 2/2026)…",
+   "data": "2026-12-28T17:38:05Z",
+   "visto": "2026-12-28T18:41:04Z"
+  },
   {
    "id": "2ed7b1212904985e",
    "titulo": "Vale-cultura já pode ser usado em eventos esportivos",
@@ -1324,33 +1351,6 @@
    "resumo": "O senador Jorge Seif (PL-SC) apresentou nesta segunda-feira (21) um balanço da primeira metade de seu mandato no Senado. Em pronunciamento no Plenário, ele citou propostas nas…",
    "data": "2026-12-21T19:49:26Z",
    "visto": "2026-12-21T21:32:23Z"
-  },
-  {
-   "id": "dbe430f8c36f4804",
-   "titulo": "Mourão alerta para cenário difícil em 2027",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/mourao-alerta-para-cenario-dificil-em-2027",
-   "fonte": "Agência Senado",
-   "resumo": "O senador Hamilton Mourão (Republicanos-RS) alertou para um cenário difícil para o Brasil em 2027, com riscos relacionados à conjuntura internacional, à situação fiscal, à…",
-   "data": "2026-12-21T19:16:59Z",
-   "visto": "2026-12-21T19:38:03Z"
-  },
-  {
-   "id": "666ae1ab1383c56e",
-   "titulo": "Zenaide alerta para riscos dos agrotóxicos e cobra mais fiscalização",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/zenaide-alerta-para-riscos-dos-agrotoxicos-e-cobra-mais-fiscalizacao",
-   "fonte": "Agência Senado",
-   "resumo": "A senadora Zenaide Maia (PSD-RN), em pronunciamento no Plenário nesta segunda-feira (21), alertou para os riscos dos agrotóxicos à saúde da população e defendeu o reforço da…",
-   "data": "2026-12-21T19:02:41Z",
-   "visto": "2026-12-21T19:38:03Z"
-  },
-  {
-   "id": "5a3fcb9fe2c2ca8d",
-   "titulo": "Confira os destaques do Senado na área da saúde em 2026",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026",
-   "fonte": "Agência Senado",
-   "resumo": "Um dos destaques da atuação do Senado na área da saúde, neste ano, foi a aprovação da aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às…",
-   "data": "2026-12-21T18:17:49Z",
-   "visto": "2026-12-21T18:38:51Z"
   }
  ]
 }
