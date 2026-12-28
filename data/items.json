@@ -1,7 +1,25 @@
 {
- "hash": "bb123aed2f80e4217fadd63c8ebef3543b5db1f7",
- "atualizado_em": "2026-12-27T15:59:31Z",
+ "hash": "ac3c98b2daba5ad33dff2eecc7a5192b05e7bce1",
+ "atualizado_em": "2026-12-28T12:47:28Z",
  "items": [
+  {
+   "id": "e87bda760241307c",
+   "titulo": "Áudio: Integração de prontuários das redes pública e privada vai à sanção",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao",
+   "fonte": "Agência Senado",
+   "resumo": "Seguiu para sanção presidencial o projeto aprovado pelo Senado que regulamenta a chamada Rede Nacional de Dados em Saúde e unifica, de forma gradual, prontuários das redes pública…",
+   "data": "2026-12-28T12:29:57Z",
+   "visto": "2026-12-28T12:47:28Z"
+  },
+  {
+   "id": "47d50b5221f9a025",
+   "titulo": "Áudio: Derrubada de vetos garante recursos do Fust para inclusão digital",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital",
+   "fonte": "Agência Senado",
+   "resumo": "Os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão ser bloqueados para atender a emergências financeiras. Com a derrubada dos vetos da…",
+   "data": "2026-12-28T12:14:44Z",
+   "visto": "2026-12-28T12:47:28Z"
+  },
   {
    "id": "7726db33c4b26a2c",
    "titulo": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
@@ -1332,24 +1350,6 @@
    "fonte": "Amazonas Atual",
    "resumo": "A redução da frota de ônibus ocorreu em Salvador (BA) no segundo turno da eleição para presidente da República",
    "data": "2026-12-21T13:50:00Z",
-   "visto": "2026-12-21T14:45:33Z"
-  },
-  {
-   "id": "5c212a54db1c5236",
-   "titulo": "Audo Faleiro assumirá Itamaraty com a missão de apaziguar relação com os EUA",
-   "link": "https://amazonasatual.com.br/audo-faleiro-assumira-itamaraty-com-comissao-de-apaziguar-relacao-com-os-eua/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Novo ministro das Relações Exteriores também terá que administrar a crise do Mercosul com Argentina e Uruguai",
-   "data": "2026-12-21T13:45:00Z",
-   "visto": "2026-12-21T15:42:20Z"
-  },
-  {
-   "id": "e9611a7a7e47f025",
-   "titulo": "Presidente do STF convoca sessão virtual para decidir sobre guerra de liminares",
-   "link": "https://amazonasatual.com.br/presidente-do-stf-convoca-sessao-virtual-para-decidir-sobre-guerra-de-liminares/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ministro Edson Fachin quer acabar com emissão de ordens conflitantes de ministros que anulam decisões uns dos outros",
-   "data": "2026-12-21T13:28:00Z",
    "visto": "2026-12-21T14:45:33Z"
   }
  ]
