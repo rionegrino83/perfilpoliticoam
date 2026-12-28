@@ -1,7 +1,61 @@
 {
- "hash": "ac3c98b2daba5ad33dff2eecc7a5192b05e7bce1",
- "atualizado_em": "2026-12-28T12:47:28Z",
+ "hash": "5616452f64b30067836b3e5b5d4321b1a98ee3d9",
+ "atualizado_em": "2026-12-28T13:57:20Z",
  "items": [
+  {
+   "id": "99139119190f74b6",
+   "titulo": "Prefeito de Caapiranga abre processo para anular contrato de caminhão-pipa",
+   "link": "https://amazonasatual.com.br/prefeito-de-caapiranga-abre-processo-para-anular-contrato-de-caminhao-pipa/",
+   "fonte": "Amazonas Atual",
+   "resumo": "De acordo com alerta do Tribunal de Contas da União, o veículo entregue pela empresa tem especificações diferentes das licitadas pela prefeitura do município",
+   "data": "2026-12-28T13:55:05Z",
+   "visto": "2026-12-28T13:57:20Z"
+  },
+  {
+   "id": "4eba98eb569d4cf1",
+   "titulo": "Tabatinga reconhece dívida de R$ 87,8 milhões com previdência de servidores",
+   "link": "https://amazonasatual.com.br/tabatinga-reconhece-divida-de-r-878-milhoes-com-previdencia-de-servidores/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A Prefeitura de Tabatinga publicou no Diário Oficial dos Municípios do Amazonas um acordo para parar a dívida ao instituto de previdência municipal",
+   "data": "2026-12-28T13:49:59Z",
+   "visto": "2026-12-28T13:57:20Z"
+  },
+  {
+   "id": "b4a0d2c81158218b",
+   "titulo": "MP-AM cobra concurso em Eirunepé após 19 anos; temporários são quase 70%",
+   "link": "https://amazonasatual.com.br/mp-am-cobra-concurso-em-eirunepe-apos-19-anos-temporarios-sao-quase-70/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A Prefeitura de Eirunepé realizou o último concurso público em 2007, e atualmente contrata mais de 2.500 servidores temporários",
+   "data": "2026-12-28T13:45:27Z",
+   "visto": "2026-12-28T13:57:20Z"
+  },
+  {
+   "id": "cc485702c2b5ed89",
+   "titulo": "Brasil condena ‘nos mais veementes termos’ ataques dos EUA a Cuba",
+   "link": "https://amazonasatual.com.br/brasil-condena-nos-mais-veementes-termos-ataques-dos-eua-a-cuba/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Governo brasileiro manifesta preocupação com a escalada da violência dos Estados Unidos contra países da América Latina e Caribe",
+   "data": "2026-12-28T13:38:59Z",
+   "visto": "2026-12-28T13:57:20Z"
+  },
+  {
+   "id": "086ab9e782b4ce20",
+   "titulo": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
+   "fonte": "Agência Senado",
+   "resumo": "O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026. Mesmo com os efeitos das guerras na Ucrânia e no Irã, que…",
+   "data": "2026-12-28T13:04:12Z",
+   "visto": "2026-12-28T13:57:20Z"
+  },
+  {
+   "id": "e8bb4f5ab37c113c",
+   "titulo": "Medida provisória abre crédito de R$ 3 bilhões para precatórios do Fundef",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos…",
+   "data": "2026-12-28T12:55:14Z",
+   "visto": "2026-12-28T13:57:20Z"
+  },
   {
    "id": "e87bda760241307c",
    "titulo": "Áudio: Integração de prontuários das redes pública e privada vai à sanção",
@@ -1296,60 +1350,6 @@
    "fonte": "Agência Brasil — Política",
    "resumo": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019…",
    "data": "2026-12-21T14:36:00Z",
-   "visto": "2026-12-21T14:45:33Z"
-  },
-  {
-   "id": "e833bb8be6c45347",
-   "titulo": "Governadores do Nordeste discutem recursos e crise climática com União",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
-   "fonte": "Agência Brasil — Política",
-   "resumo": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019…",
-   "data": "2026-12-21T14:36:00Z",
-   "visto": "2026-12-21T16:39:51Z"
-  },
-  {
-   "id": "80a790044099a5f4",
-   "titulo": "‘Estamos encontrando terra arrasada’, diz Omar sobre Governo do Amazonas",
-   "link": "https://amazonasatual.com.br/estamos-encontrando-terra-arrasada-diz-omar-sobre-governo-do-am/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Equipe de transição alega déficit de R$ 14 bilhões, e governador eleito anuncia auditoria em contratos e admite atraso no início das aulas em 2027",
-   "data": "2026-12-21T14:16:30Z",
-   "visto": "2026-12-21T14:45:33Z"
-  },
-  {
-   "id": "e89ae19a1a43b61e",
-   "titulo": "Governo federal institui salvaguarda para produtos industriais",
-   "link": "https://amazonasatual.com.br/governo-federal-institui-salvaguarda-para-produtos-industriais/",
-   "fonte": "Amazonas Atual",
-   "resumo": "A salvaguarda bilateral é um mecanismo de defesa que permite ao Brasil adotar medidas temporárias para proteger a indústria",
-   "data": "2026-12-21T14:15:02Z",
-   "visto": "2026-12-21T14:45:33Z"
-  },
-  {
-   "id": "b91d6637059c6946",
-   "titulo": "STF enfrentará código de ética, investigação de ministro e possível perda de autonomia",
-   "link": "https://amazonasatual.com.br/stf-enfrentara-codigo-de-etica-investigacao-de-ministro-e-possivel-perda-de-autonomia/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Questões polêmicas envolvem o Supremo Tribunal Federal em 2027. STF será confrontado com limites da atuação dos ministros",
-   "data": "2026-12-21T13:55:08Z",
-   "visto": "2026-12-21T14:45:33Z"
-  },
-  {
-   "id": "5f435751711814ea",
-   "titulo": "Projeto institui Marco Legal da Emergência Climática para agilizar ações públicas",
-   "link": "https://amazonasatual.com.br/projeto-institui-marco-legal-da-emergencia-climatica-para-agilizar-acoes-publicas/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Proposta foi apresentada pela deputada federal Marina Silva (Rede-SP) e cria o Sistema Único de Segurança Climática",
-   "data": "2026-12-21T13:53:00Z",
-   "visto": "2026-12-21T15:42:20Z"
-  },
-  {
-   "id": "20a8a7e694798c36",
-   "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus na eleição",
-   "link": "https://amazonasatual.com.br/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-na-eleicao/",
-   "fonte": "Amazonas Atual",
-   "resumo": "A redução da frota de ônibus ocorreu em Salvador (BA) no segundo turno da eleição para presidente da República",
-   "data": "2026-12-21T13:50:00Z",
    "visto": "2026-12-21T14:45:33Z"
   }
  ]
