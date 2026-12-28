@@ -1,7 +1,43 @@
 {
- "hash": "c47f6eaa139a7b65e0db41f909cd06332afc0bbd",
- "atualizado_em": "2026-12-28T14:50:22Z",
+ "hash": "48f61264f3ae405442e759f4f1ef7b7bbc898887",
+ "atualizado_em": "2026-12-28T15:42:22Z",
  "items": [
+  {
+   "id": "43a29a7028166ee6",
+   "titulo": "Lula termina terceiro mandato com 49% de aprovação e 47% de desaprovação",
+   "link": "https://amazonasatual.com.br/lula-termina-terceiro-mandato-com-49-de-aprovacao-e-47-de-desaprovacao/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Pesquisa Nexus mostra estabilidade nos índices em relação a novembro; apenas 40% dos brasileiros acreditam que o próximo mandato será melhor que o atual",
+   "data": "2026-12-28T15:39:52Z",
+   "visto": "2026-12-28T15:42:22Z"
+  },
+  {
+   "id": "f22ee3b2040a78aa",
+   "titulo": "Governadores tomam posse em nova data em 2027; quatro são senadores",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/governadores-tomam-posse-em-nova-data-em-2027-quatro-sao-senadores",
+   "fonte": "Agência Senado",
+   "resumo": "Pela primeira vez, os governadores e vice-governadores dos 26 estados e do Distrito Federal tomarão posse em 6 de janeiro, cinco dias depois da data tradicional. Entre os eleitos…",
+   "data": "2026-12-28T15:37:24Z",
+   "visto": "2026-12-28T15:42:22Z"
+  },
+  {
+   "id": "631a0fa1949a8133",
+   "titulo": "Vetada inclusão de equoterapia entre práticas terapêuticas do SUS",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus",
+   "fonte": "Agência Senado",
+   "resumo": "O presidente da República, Luiz Inácio Lula da Silva, decidiu por vetar integralmente projeto de lei que autorizava a inclusão da equoterapia entre as práticas terapêuticas do…",
+   "data": "2026-12-28T15:36:25Z",
+   "visto": "2026-12-28T15:42:22Z"
+  },
+  {
+   "id": "31a6982c68c78bac",
+   "titulo": "Prefeitura de Iranduba registra ata de R$ 42,7 milhões para compra de equipamentos",
+   "link": "https://amazonasatual.com.br/prefeitura-de-iranduba-registra-ata-de-r-427-milhoes-para-compra-de-equipamentos/",
+   "fonte": "Amazonas Atual",
+   "resumo": "O maior volume de recursos está concentrado no Lote 3, no valor de R$ 22,4 milhões, destinado à compra de mobiliário escolar",
+   "data": "2026-12-28T14:53:42Z",
+   "visto": "2026-12-28T15:42:22Z"
+  },
   {
    "id": "15e2f2a10c4cc1ca",
    "titulo": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
@@ -1315,42 +1351,6 @@
    "resumo": "Com mais de 32 milhões de pessoas acima dos 60 anos, contingente que deve dobrar nas próximas três décadas, o país passa a contar com uma nova política pública voltada ao cuidado…",
    "data": "2026-12-21T16:06:48Z",
    "visto": "2026-12-21T16:39:51Z"
-  },
-  {
-   "id": "b079ed2af9a0a568",
-   "titulo": "Áudio: CE aprova títulos de capitais nacionais para três cidades do Ceará",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/ce-aprova-titulos-de-capitais-nacionais-para-tres-cidades-do-ceara",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Educação e Cultura (CE) aprovou três projetos do senador Eduardo Girão (Novo-CE) que homenageiam municípios cearenses. Limoeiro do Norte pode receber o título de…",
-   "data": "2026-12-21T15:55:53Z",
-   "visto": "2026-12-21T16:39:51Z"
-  },
-  {
-   "id": "0f0d14749d61c5fc",
-   "titulo": "Áudio: Lei cria Força Nacional do SUS para atuar em emergências",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-cria-forca-nacional-do-sus-para-atuar-em-emergencias",
-   "fonte": "Agência Senado",
-   "resumo": "A lei que torna permanente a Força Nacional do Sistema Único de Saúde foi sancionada na quinta-feira (17) pelo presidente Lula. A Lei 15.589, de 2026, do deputado licenciado e…",
-   "data": "2026-12-21T15:49:48Z",
-   "visto": "2026-12-21T16:39:51Z"
-  },
-  {
-   "id": "c6fae1e12256c0b2",
-   "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
-   "fonte": "Agência Senado",
-   "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro…",
-   "data": "2026-12-21T15:16:47Z",
-   "visto": "2026-12-21T16:39:51Z"
-  },
-  {
-   "id": "a2ab7be0a7163333",
-   "titulo": "Omar Aziz confirma secretários para a gestão pública a partir de 2027",
-   "link": "https://amazonasatual.com.br/omar-aziz-confirma-secretarios-para-a-gestao-publica-a-partir-de-2027/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Governador eleito confirmou os nomes de Dan Câmara, Rossieli Soares, José Roque Nunes, Joyce Coelho e Márcio Noronha para assumir secretarias",
-   "data": "2026-12-21T14:52:44Z",
-   "visto": "2026-12-21T15:42:20Z"
   }
  ]
 }
