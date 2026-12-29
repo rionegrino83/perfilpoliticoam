@@ -1,7 +1,25 @@
 {
- "hash": "37c5fb22bfc77b06f678024b4a09abada80ebe39",
- "atualizado_em": "2026-12-29T18:41:51Z",
+ "hash": "0f10497398e50a1057d8c4679627b8924d065145",
+ "atualizado_em": "2026-12-29T19:44:19Z",
  "items": [
+  {
+   "id": "2bcbd1cc1da11aaf",
+   "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores",
+   "link": "https://amazonasatual.com.br/alcolumbre-aumenta-auxilio-moradia-e-cota-parlamentar-para-senadores/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Para o auxílio-moradia, o aumento deve superar 90%, e para a cota parlamentar, será de aproximadamente 7,3%",
+   "data": "2026-12-29T19:16:19Z",
+   "visto": "2026-12-29T19:44:19Z"
+  },
+  {
+   "id": "ba9a7bf24fe11150",
+   "titulo": "MP investiga dívida de R$ 1,91 milhão nas contas de energia de Uarini",
+   "link": "https://amazonasatual.com.br/mp-investiga-divida-de-r-191-milhao-nas-contas-de-energia-de-uarini/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Ministério Público vai pedir informações à Âmbar Energia, à Prefeitura de Uarini e ao Tribunal de Contas do Amazonas",
+   "data": "2026-12-29T18:42:33Z",
+   "visto": "2026-12-29T19:44:19Z"
+  },
   {
    "id": "82c411083e6d684b",
    "titulo": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
@@ -16,7 +34,7 @@
    "titulo": "Áudio: Senado vai debater proposta de porte de arma para mulheres sob medida protetiva",
    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vai-debater-proposta-de-porte-de-arma-para-mulheres-sob-medida-protetiva",
    "fonte": "Agência Senado",
-   "resumo": "A Comissão de Segurança Pública do Senado (CSP) fará em 2027 uma audiência pública para discutir um projeto que autoriza o porte de arma de fogo para mulheres sob medida protetiva…",
+   "resumo": "A Comissão de Segurança Pública do Senado (CSP) fará em 2027 uma audiência pública para discutir o PL 3.272/2024, projeto que autoriza o porte de arma de fogo para mulheres sob…",
    "data": "2026-12-29T18:34:49Z",
    "visto": "2026-12-29T18:41:51Z"
   },
@@ -52,7 +70,7 @@
    "titulo": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
    "fonte": "Agência Brasil — Política",
-   "resumo": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, a pasta informou que…",
+   "resumo": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, o GDF informou que o…",
    "data": "2026-12-29T18:02:00Z",
    "visto": "2026-12-29T18:41:51Z"
   },
@@ -67,10 +85,10 @@
   },
   {
    "id": "454a290088bcda6e",
-   "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+   "titulo": "Prorrogada até 2027 isenção de taxa de navegação de carga no Norte e Nordeste",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
    "fonte": "Agência Senado",
-   "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A…",
+   "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 8 de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A…",
    "data": "2026-12-29T17:56:32Z",
    "visto": "2026-12-29T18:41:51Z"
   },
@@ -124,7 +142,7 @@
    "titulo": "Educação financeira passa a ser tema obrigatório nas escolas",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
    "fonte": "Agência Senado",
-   "resumo": "Alunos dos ensinos fundamental e médio passarão a ter a educação financeira como parte dos currículos escolares. A mudança está na em lei publicada nesta terça-feira (29) no…",
+   "resumo": "Alunos dos ensinos fundamental e médio passarão a ter educação financeira como parte dos currículos escolares. A mudança está na lei publicada nesta terça-feira (29) no Diário…",
    "data": "2026-12-29T17:18:07Z",
    "visto": "2026-12-29T17:39:00Z"
   },
@@ -1333,24 +1351,6 @@
    "resumo": "A Comissão de Segurança Pública (CSP) aprovou o projeto de lei que estabelece medidas específicas para o atendimento de mulheres indígenas vítimas de violência doméstica e…",
    "data": "2026-12-22T13:43:46Z",
    "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "3a81b6572fe72ccc",
-   "titulo": "Fux rejeita proposta de Gilmar sobre decisões individuais e Mendonça pede vista",
-   "link": "https://amazonasatual.com.br/fux-rejeita-proposta-de-gilmar-sobre-decisoes-individuais-e-mendonca-pede-vista/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Gilmar Mendes propôs restringir decisões individuais sobre determinações de outro ministro, mas sugestão foi rejeitada",
-   "data": "2026-12-22T13:36:15Z",
-   "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "8ffc90387367dc36",
-   "titulo": "Fonteles (PI) tem melhor avaliação e Roberto Cidade (AM) a pior entre os governadores",
-   "link": "https://amazonasatual.com.br/fonteles-pi-tem-melhor-avaliacao-e-roberto-cidade-am-a-pior-entre-os-governadores/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Avaliação foi revelada pela Quaest em pesquisa sobre os governadores dos 27 estados e do Distrito Federal",
-   "data": "2026-12-22T13:33:00Z",
-   "visto": "2026-12-22T16:41:28Z"
   }
  ]
 }
