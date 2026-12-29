@@ -1,7 +1,34 @@
 {
- "hash": "3cf462f882e76aa56d6162c34e919d5acbe3336e",
- "atualizado_em": "2026-12-29T15:42:35Z",
+ "hash": "4e0317d7967e6550a67227471e4f1dadfab32f0d",
+ "atualizado_em": "2026-12-29T16:42:17Z",
  "items": [
+  {
+   "id": "9383c1725f3fb277",
+   "titulo": "Lei institui a Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-institui-a-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
+   "fonte": "Agência Senado",
+   "resumo": "A Semana Nacional de Enfrentamento das Parasitoses Intestinais será celebrada, anualmente, na semana que compreender o dia 25 de junho. A lei que trata do assunto foi publicada…",
+   "data": "2026-12-29T16:32:00Z",
+   "visto": "2026-12-29T16:42:17Z"
+  },
+  {
+   "id": "8169906a43f410c4",
+   "titulo": "Romaria de Veranópolis (RS) ganha reconhecimento nacional",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/romaria-de-veranopolis-rs-ganha-reconhecimento-nacional",
+   "fonte": "Agência Senado",
+   "resumo": "A Romaria de Nossa Senhora de Lourdes, realizada anualmente em 11 de fevereiro, em Veranópolis (RS), foi reconhecida como manifestação da cultura nacional. Sancionada pelo…",
+   "data": "2026-12-29T16:29:48Z",
+   "visto": "2026-12-29T16:42:17Z"
+  },
+  {
+   "id": "04210b5b42cf2137",
+   "titulo": "Lei reconhece a Rota Turística Religiosa do Cariri, no Ceará",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-reconhece-a-rota-turistica-religiosa-do-cariri-no-ceara",
+   "fonte": "Agência Senado",
+   "resumo": "A Rota Turística Religiosa do Cariri, no Ceará, agora é reconhecida em lei. Publicada no Diário Oficial da União (DOU) desta terça-feira (29), a Lei 15.613/2026 estabelece que a…",
+   "data": "2026-12-29T16:12:19Z",
+   "visto": "2026-12-29T16:42:17Z"
+  },
   {
    "id": "1914447625dcdb57",
    "titulo": "Dia da Previdência Complementar será celebrado em 16 de abril",
@@ -76,7 +103,7 @@
   },
   {
    "id": "e52fde0fe543ed59",
-   "titulo": "Áudio: Veículos do Legislativo preparam cobertura especial para a posse",
+   "titulo": "Áudio: Veículos de imprensa do Legislativo preparam cobertura especial para a posse",
    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/veiculos-do-legislativo-preparam-cobertura-especial-para-a-posse",
    "fonte": "Agência Senado",
    "resumo": "A cerimônia da posse presidencial, em 5 de janeiro, começa às 9h30. Para mostrar cada etapa do evento, Rádio e TV Senado e Rádio e TV Câmara fazem transmissão conjunta das 8h às…",
@@ -1324,33 +1351,6 @@
    "resumo": "O Plenário do Senado aprovou nesta segunda-feira (21) o projeto de lei que cria e regulamenta a profissão de brigadista florestal. O projeto (PL 3.485/2024) estabelece regras…",
    "data": "2026-12-21T22:47:08Z",
    "visto": "2026-12-21T23:28:20Z"
-  },
-  {
-   "id": "50d8cf003ce3a41a",
-   "titulo": "Destaques da semana (14 a 18 de dezembro)",
-   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/destaques-da-semana-14-a-18-de-dezembro",
-   "fonte": "Agência Senado",
-   "resumo": "",
-   "data": "2026-12-21T22:41:28Z",
-   "visto": "2026-12-21T23:28:20Z"
-  },
-  {
-   "id": "465e238c665719d0",
-   "titulo": "Vídeo: Restrições à carne brasileira: Davi defende Lei da Reciprocidade com União Europeia",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/restricoes-a-carne-brasileira-davi-defende-lei-da-reciprocidade-com-uniao-europeia",
-   "fonte": "Agência Senado",
-   "resumo": "Nesta segunda-feira (21), o presidente Davi Alcolumbre (União-AP) endossou manifestação da senadora Tereza Cristina (PP-MS) sobre as restrições impostas pela União Europeia (UE) à…",
-   "data": "2026-12-21T22:34:39Z",
-   "visto": "2026-12-21T23:28:20Z"
-  },
-  {
-   "id": "9ebd76856ff06a81",
-   "titulo": "Áudio: Senado aprova reajuste das custas da Justiça do Trabalho e criação de vagas em TRFs",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-reajuste-das-custas-da-justica-do-trabalho-e-criacao-de-vagas-em-trfs",
-   "fonte": "Agência Senado",
-   "resumo": "O Senado aprovou nesta segunda (21) o PL 1.290/2022, projeto que prevê o reajuste anual das custas e dos emolumentos da Justiça do Trabalho pelo IPCA e cria o Fundo Especial da…",
-   "data": "2026-12-21T22:20:33Z",
-   "visto": "2026-12-21T22:31:23Z"
   }
  ]
 }
