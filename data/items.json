@@ -1,7 +1,16 @@
 {
- "hash": "0f10497398e50a1057d8c4679627b8924d065145",
- "atualizado_em": "2026-12-29T19:44:19Z",
+ "hash": "01d4efd497908b8c57041fe15567e6cc35326d79",
+ "atualizado_em": "2026-12-29T22:28:53Z",
  "items": [
+  {
+   "id": "19dfb17b10f3d13c",
+   "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios…",
+   "data": "2026-12-29T22:10:00Z",
+   "visto": "2026-12-29T22:28:53Z"
+  },
   {
    "id": "2bcbd1cc1da11aaf",
    "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores",
@@ -1342,15 +1351,6 @@
    "resumo": "Samuel Hanan apresenta propostas ao governador eleito Omar Aziz (PSD) inspirado na criação da UEA (Universidade do Estado do Amazonas)",
    "data": "2026-12-22T14:11:26Z",
    "visto": "2026-12-22T14:43:41Z"
-  },
-  {
-   "id": "29fe74a101bfc853",
-   "titulo": "Áudio: CSP aprova atendimento especial a mulheres indígenas vítimas de violência",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-atendimento-especial-a-mulheres-indigenas-vitimas-de-violencia",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Segurança Pública (CSP) aprovou o projeto de lei que estabelece medidas específicas para o atendimento de mulheres indígenas vítimas de violência doméstica e…",
-   "data": "2026-12-22T13:43:46Z",
-   "visto": "2026-12-22T13:53:49Z"
   }
  ]
 }
