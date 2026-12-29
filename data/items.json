@@ -1,7 +1,106 @@
 {
- "hash": "f24fddbda8d5dd2d961fca1b8dfba8d68b386044",
- "atualizado_em": "2026-12-29T17:39:00Z",
+ "hash": "37c5fb22bfc77b06f678024b4a09abada80ebe39",
+ "atualizado_em": "2026-12-29T18:41:51Z",
  "items": [
+  {
+   "id": "82c411083e6d684b",
+   "titulo": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional",
+   "fonte": "Agência Senado",
+   "resumo": "O presidente da República, Luiz Inácio Lula da Silva, sancionou nesta segunda-feira (28) a Lei 15.604, de 2026, que reconhece o Movimento Cultural Roraimeira, como manifestação da…",
+   "data": "2026-12-29T18:37:36Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "cce5a55a3b5b030a",
+   "titulo": "Áudio: Senado vai debater proposta de porte de arma para mulheres sob medida protetiva",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vai-debater-proposta-de-porte-de-arma-para-mulheres-sob-medida-protetiva",
+   "fonte": "Agência Senado",
+   "resumo": "A Comissão de Segurança Pública do Senado (CSP) fará em 2027 uma audiência pública para discutir um projeto que autoriza o porte de arma de fogo para mulheres sob medida protetiva…",
+   "data": "2026-12-29T18:34:49Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "6e21069980fd3173",
+   "titulo": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+   "fonte": "Agência Senado",
+   "resumo": "O Sistema Único de Saúde (SUS) deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. É o que determina a…",
+   "data": "2026-12-29T18:16:55Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "664fca1550f9562f",
+   "titulo": "Lei garante fala da defesa no julgamento de habeas corpus",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+   "fonte": "Agência Senado",
+   "resumo": "O direito à sustentação oral (fala da defesa aos juízes antes da decisão) no julgamento de habeas corpus agora é garantido na legislação. A regra está em lei publicada nesta…",
+   "data": "2026-12-29T18:15:14Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "8ca0854e14bc5e5e",
+   "titulo": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
+   "fonte": "Agência Senado",
+   "resumo": "As jogadoras titulares e reservas da seleção brasileira feminina de futebol que participaram da Copa do Mundo de 1995 poderão receber um prêmio de R$ 500 mil cada. A medida está…",
+   "data": "2026-12-29T18:08:02Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "b6271d25185f5de4",
+   "titulo": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, a pasta informou que…",
+   "data": "2026-12-29T18:02:00Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "a88ad386636e0151",
+   "titulo": "Professores cobram do Estado pagamento de abono do Fundeb",
+   "link": "https://amazonasatual.com.br/professores-cobram-do-estado-pagamento-de-abono-do-fundeb/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Profissionais realizaram manifestação em frente a sede do Governo do Amazonas, em Manaus, para cobrar a promessa feita pelo governador Roberto Cidade",
+   "data": "2026-12-29T18:00:41Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "454a290088bcda6e",
+   "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A…",
+   "data": "2026-12-29T17:56:32Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "1d017e251ac1139e",
+   "titulo": "Áudio: Ângela Diniz: 50 anos de um marco na mobilização pelo direito à vida das mulheres",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/angela-diniz-50-anos-de-um-marco-na-mobilizacao-pelo-direito-a-vida-das-mulheres",
+   "fonte": "Agência Senado",
+   "resumo": "O assassinato de Ângela Diniz, em Búzios, litoral do Rio de Janeiro, completa 50 anos nesta quarta-feira (30). A senadora Zenaide Maia (PSD-RN) destacou a mobilização das mulheres…",
+   "data": "2026-12-29T17:52:47Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "c6113c183343a9dc",
+   "titulo": "Lei garante benefício social a trabalhador contratado por safra",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
+   "fonte": "Agência Senado",
+   "resumo": "A remuneração dos trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais. A medida está prevista na Lei…",
+   "data": "2026-12-29T17:46:40Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
+  {
+   "id": "1026e318236164e1",
+   "titulo": "Toledo, no Paraná, recebe título de capital nacional da proteína animal",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/toledo-no-parana-recebe-titulo-de-capital-nacional-da-proteina-animal",
+   "fonte": "Agência Senado",
+   "resumo": "Foi publicada no Diário Oficial da União desta terça-feira (29) a Lei 15.608, que dá ao município de Toledo, localizado no oeste paranaense, o título de Capital Nacional da…",
+   "data": "2026-12-29T17:44:15Z",
+   "visto": "2026-12-29T18:41:51Z"
+  },
   {
    "id": "c7b909088be6c2d8",
    "titulo": "Lei garante assistência integral pelo SUS a vítimas de queimaduras",
@@ -1252,105 +1351,6 @@
    "resumo": "Avaliação foi revelada pela Quaest em pesquisa sobre os governadores dos 27 estados e do Distrito Federal",
    "data": "2026-12-22T13:33:00Z",
    "visto": "2026-12-22T16:41:28Z"
-  },
-  {
-   "id": "9237e55fa88ff696",
-   "titulo": "Presidente do STF diz que buscará consenso sobre restrição a decisões individuais",
-   "link": "https://amazonasatual.com.br/presidente-do-stf-diz-que-buscara-consenso-para-restringir-decisoes-individuais/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Edson Fachin se refere a proposta do ministro Gilmar Mendes para restringir decisões individuais no STF",
-   "data": "2026-12-22T13:30:00Z",
-   "visto": "2026-12-22T14:43:41Z"
-  },
-  {
-   "id": "21b0e2f1f2f33d20",
-   "titulo": "Senado amplia instrumentos de combate à violência contra a mulher em 2026",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026",
-   "fonte": "Agência Senado",
-   "resumo": "A Pesquisa Nacional de Violência contra a Mulher de 2025, conduzida pelo DataSenado, aponta que 3,7 milhões de brasileiras sofreram violência doméstica ou familiar nos 12 meses…",
-   "data": "2026-12-22T13:06:55Z",
-   "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "1da8721285d073b0",
-   "titulo": "Vídeo: Sessão não deliberativa – 22/12/26",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/acompanhe-ao-vivo-sessao-nao-deliberativa-2013-22-12-26",
-   "fonte": "Agência Senado",
-   "resumo": "",
-   "data": "2026-12-22T13:04:28Z",
-   "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "1a4e2597ff3eb506",
-   "titulo": "Governo lança portarias para construir 9.499 moradias do Minha Casa",
-   "link": "https://amazonasatual.com.br/governo-lanca-portarias-para-construir-9-499-moradias-do-minha-casa/",
-   "fonte": "Amazonas Atual",
-   "resumo": "As novas habitações serão construídas em 18 estados a partir de 2027. Também há 762 imóveis para a área rural",
-   "data": "2026-12-22T13:03:40Z",
-   "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "2323e8b394f7818d",
-   "titulo": "Magno Malta relembra CPI da Pedofilia e destaca mudanças na legislação",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/magno-malta-relembra-cpi-da-pedofilia-e-destaca-mudancas-na-legislacao",
-   "fonte": "Agência Senado",
-   "resumo": "Em pronunciamento no Plenário na segunda-feira (21), o senador Magno Malta (PL-ES) relembrou sua atuação como presidente da CPI da Pedofilia, instalada em 2008, e destacou…",
-   "data": "2026-12-22T12:48:41Z",
-   "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "bb26ffb1ba92fc11",
-   "titulo": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
-   "link": "https://amazonasatual.com.br/pf-faz-operacao-em-enderecos-ligados-a-flavio-bolsonaro-e-willer-tomaz/",
-   "fonte": "Amazonas Atual",
-   "resumo": "PF investiga uso de empresas, contas de laranjas e plataformas de apostas esportivas para ocultar recursos de possível origem ilícita",
-   "data": "2026-12-22T12:36:00Z",
-   "visto": "2026-12-22T13:53:49Z"
-  },
-  {
-   "id": "3289ff2c94d05164",
-   "titulo": "MPF aciona Justiça e cobra R$ 6,5 milhões por ameaças a deputada eleita",
-   "link": "https://amazonasatual.com.br/mpf-aciona-justica-e-cobra-r-65-milhoes-por-ameacas-a-deputada-eleita/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ação é contra influenciador e as redes sociais TikTok, Instagram, Facebook e X por ataques à deputada Ana Lisa Santos Silva",
-   "data": "2026-12-22T12:15:52Z",
-   "visto": "2026-12-22T12:45:42Z"
-  },
-  {
-   "id": "090220540c82b11a",
-   "titulo": "MPE processa governador Roberto Cidade por uso eleitoral da Aadesam",
-   "link": "https://amazonasatual.com.br/mpe-processa-governador-roberto-cidade-por-uso-eleitoral-da-aadesam/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ministério Público Eleitoral afirma que foi identificado pagamento via Pix entre R$ 1 mil e R$ 3 mil para pessoas físicas na campanha eleitoral",
-   "data": "2026-12-22T12:05:44Z",
-   "visto": "2026-12-22T12:45:42Z"
-  },
-  {
-   "id": "81cf96c314bc23bc",
-   "titulo": "Áudio: Regulamentação da profissão de brigadista florestal vai à sanção",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao",
-   "fonte": "Agência Senado",
-   "resumo": "O Senado aprovou nesta segunda-feira (21) o projeto que cria e regulamenta a profissão de brigadista florestal. O PL 3.485/2024, que segue para sanção presidencial, prevê…",
-   "data": "2026-12-22T12:05:10Z",
-   "visto": "2026-12-22T12:45:42Z"
-  },
-  {
-   "id": "dba20dd48cf03708",
-   "titulo": "Vídeo: Senado aprovou 30 propostas prioritárias para o Executivo, diz líder do governo",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprovou-30-propostas-prioritarias-para-o-executivo-diz-lider-do-governo",
-   "fonte": "Agência Senado",
-   "resumo": "Em balanço apresentado nesta segunda-feira (21), a senadora Teresa Leitão (PT-PE) destacou que o Senado aprovou 30 matérias consideradas prioritárias pelo governo federal em menos…",
-   "data": "2026-12-22T12:00:06Z",
-   "visto": "2026-12-22T12:45:42Z"
-  },
-  {
-   "id": "c554a1dd3c08b8a5",
-   "titulo": "Gilmar Mendes restabelece desconto de mensalidades do Sintjam em folha",
-   "link": "https://amazonasatual.com.br/gilmar-mendes-restabelece-desconto-de-mensalidades-do-sintjam-em-folha/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ministro considerou que o TJAM não demonstrou interesse público que justificasse o encerramento do convênio com o sindicato",
-   "data": "2026-12-22T11:34:13Z",
-   "visto": "2026-12-22T11:36:32Z"
   }
  ]
 }
