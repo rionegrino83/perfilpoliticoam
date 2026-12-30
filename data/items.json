@@ -1,7 +1,16 @@
 {
- "hash": "ead5d993a1d2e2c3cb13e2eee76eaaa7fde511f6",
- "atualizado_em": "2026-12-30T21:33:14Z",
+ "hash": "df93357cb4b9928754a2e5a7f8a306928030d7fb",
+ "atualizado_em": "2026-12-30T23:29:24Z",
  "items": [
+  {
+   "id": "64ab67127dc33017",
+   "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de…",
+   "data": "2026-12-30T22:51:00Z",
+   "visto": "2026-12-30T23:29:24Z"
+  },
   {
    "id": "e7a17b8370354e74",
    "titulo": "Moraes nega redução das penas de seis aliados de Bolsonaro na trama golpista",
@@ -1342,15 +1351,6 @@
    "resumo": "O senador, que está fugido nos EUA, acusa o presidente e o vice reeleitos de usar estrutura do governo na campanha",
    "data": "2026-12-23T12:07:00Z",
    "visto": "2026-12-23T13:52:34Z"
-  },
-  {
-   "id": "c06ba6ed4742b9b2",
-   "titulo": "MPE pede inelegibilidade de Cidade e prefeita de Maués por abuso de poder",
-   "link": "https://amazonasatual.com.br/mpe-pede-inelegibilidade-de-cidade-e-prefeita-de-maues-por-abuso-de-poder/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ação é sobre uso eleitoral da distribuição de cestas básicas em Maués e também pede a condenação da prefeita, de um vereador e do coordenador da Defesa Civil",
-   "data": "2026-12-23T11:58:02Z",
-   "visto": "2026-12-23T12:45:52Z"
   }
  ]
 }
