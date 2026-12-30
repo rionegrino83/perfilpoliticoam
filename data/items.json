@@ -1,7 +1,52 @@
 {
- "hash": "ffed7569cb0582bfe1342c9a2bd85e59a54b585f",
- "atualizado_em": "2026-12-30T12:44:16Z",
+ "hash": "6c71445d7b64f869652d2e7606ad37f22f041640",
+ "atualizado_em": "2026-12-30T13:53:10Z",
  "items": [
+  {
+   "id": "1f3aef5681de48f4",
+   "titulo": "Nunes Marques autoriza diplomação de deputado de Rondônia condenado por corrupção",
+   "link": "https://amazonasatual.com.br/nunes-marques-autoriza-diplomacao-de-deputado-de-rondonia-condenado-por-corrupcao/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Decisão do presidente do TSE contraria o entendimento do relator do caso, ministro André Mendonça, que havia negado o pedido da defesa",
+   "data": "2026-12-30T13:49:20Z",
+   "visto": "2026-12-30T13:53:10Z"
+  },
+  {
+   "id": "3dc549fa292be2ec",
+   "titulo": "Renato Júnior manda recado na inauguração da Rua Gastronômica de Manaus",
+   "link": "https://amazonasatual.com.br/jogaram-pedra-renato-junior-manda-recado-na-inauguracao-da-rua-gastronomica-de-manaus/",
+   "fonte": "Amazonas Atual",
+   "resumo": "O prefeito Renato Júnior inaugurou a primeira etapa da Rua Gastronômica, no Centro Histórico de Manaus",
+   "data": "2026-12-30T13:28:32Z",
+   "visto": "2026-12-30T13:53:10Z"
+  },
+  {
+   "id": "88d5a2dbb8e6c1ac",
+   "titulo": "A faixa pode faltar, a assinatura, não: como a posse presidencial mudou desde 1891",
+   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/a-faixa-pode-faltar-a-assinatura-nao-como-a-posse-presidencial-mudou-desde-1891",
+   "fonte": "Agência Senado",
+   "resumo": "",
+   "data": "2026-12-30T13:13:35Z",
+   "visto": "2026-12-30T13:53:10Z"
+  },
+  {
+   "id": "8d5a8a9604331b84",
+   "titulo": "Lula decide indicar Tomás Paiva, comandante do Exército, ao GSI",
+   "link": "https://amazonasatual.com.br/lula-decide-indicar-tomas-paiva-comandante-do-exercito-ao-gsi/",
+   "fonte": "Amazonas Atual",
+   "resumo": "O general Tomás Paiva substituirá o também general Marcos Amaro, atual ministro do GSI, no quarto mandato de Lula",
+   "data": "2026-12-30T12:58:56Z",
+   "visto": "2026-12-30T13:53:10Z"
+  },
+  {
+   "id": "a7e4a91c2c2faa80",
+   "titulo": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+   "fonte": "Agência Senado",
+   "resumo": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de…",
+   "data": "2026-12-30T12:45:14Z",
+   "visto": "2026-12-30T13:53:10Z"
+  },
   {
    "id": "3f86e5b3b326a2ba",
    "titulo": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
@@ -1306,51 +1351,6 @@
    "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio…",
    "data": "2026-12-22T15:43:00Z",
    "visto": "2026-12-22T16:41:28Z"
-  },
-  {
-   "id": "becebc46f771a42e",
-   "titulo": "Áudio: Flávio Arns destaca política industrial e inovação entre avanços da CCT",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/flavio-arns-destaca-politica-industrial-e-inovacao-entre-avancos-da-cct",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias nos últimos dois anos, período em que foi presidida pelo senador…",
-   "data": "2026-12-22T15:40:17Z",
-   "visto": "2026-12-22T16:41:28Z"
-  },
-  {
-   "id": "6a3521d2204e57db",
-   "titulo": "Em pronunciamento, Zequinha Marinho se despede do Senado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/em-pronunciamento-zequinha-marinho-se-despede-do-senado",
-   "fonte": "Agência Senado",
-   "resumo": "O senador Zequinha Marinho (Pode-PA) fez um pronunciamento de despedida do Senado nesta terça-feira (22). Ele apresentou um balanço de sua atuação legislativa e destacou…",
-   "data": "2026-12-22T15:38:53Z",
-   "visto": "2026-12-22T16:41:28Z"
-  },
-  {
-   "id": "cd833fb0d80d3d0d",
-   "titulo": "MPE pede multa a Cidade e delegado por uso da polícia contra adversária",
-   "link": "https://amazonasatual.com.br/mpe-pede-multa-a-cidade-e-delegado-por-uso-da-policia-contra-adversaria/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Ministério Público Eleitoral acusa governador e delegado de usar material de campanha de Maria do Carmo Seffair em entrevista sobre apreensão de drogas",
-   "data": "2026-12-22T15:33:33Z",
-   "visto": "2026-12-22T15:40:30Z"
-  },
-  {
-   "id": "179a8fad0bf083fa",
-   "titulo": "Girão cobra apuração de conflitos de interesse no futebol brasileiro",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
-   "fonte": "Agência Senado",
-   "resumo": "O senador Eduardo Girão (Novo-CE) cobrou a apuração de possíveis conflitos de interesse envolvendo a fiscalização financeira dos clubes de futebol e a atuação de fundos de…",
-   "data": "2026-12-22T15:32:28Z",
-   "visto": "2026-12-22T15:40:30Z"
-  },
-  {
-   "id": "e2ad0ca195af9fb0",
-   "titulo": "Izalci cobra transparência sobre medidas para recuperar BRB",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
-   "fonte": "Agência Senado",
-   "resumo": "O senador Izalci Lucas (PL-DF) cobrou transparência sobre os custos e os riscos da operação para recuperar o Banco de Brasília (BRB). Em pronunciamento nesta terça-feira (22), ele…",
-   "data": "2026-12-22T15:25:02Z",
-   "visto": "2026-12-22T15:40:30Z"
   }
  ]
 }
