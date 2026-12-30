@@ -1,7 +1,16 @@
 {
- "hash": "01d4efd497908b8c57041fe15567e6cc35326d79",
- "atualizado_em": "2026-12-29T22:28:53Z",
+ "hash": "ebe08600f79b9c371b8848f660ef43954c8c125c",
+ "atualizado_em": "2026-12-30T00:00:31Z",
  "items": [
+  {
+   "id": "47b92a2f4a021e5e",
+   "titulo": "Governador do AM diz que não pagará abono do Fundeb por falta de dinheiro",
+   "link": "https://amazonasatual.com.br/governador-do-am-diz-que-nao-pagara-abono-do-fundeb-por-falta-de-dinheiro/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Roberto Cidade disse que as receitas a menor e o aumento salarial aos profissionais da educação neste ano impedem o pagamento de abono",
+   "data": "2026-12-29T23:31:00Z",
+   "visto": "2026-12-30T00:00:31Z"
+  },
   {
    "id": "19dfb17b10f3d13c",
    "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
@@ -1342,15 +1351,6 @@
    "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro…",
    "data": "2026-12-22T14:18:49Z",
    "visto": "2026-12-22T15:40:30Z"
-  },
-  {
-   "id": "163c3eb45a34d2dc",
-   "titulo": "Ex-vice-governador propõe pacto pela educação no AM com 5 eixos",
-   "link": "https://amazonasatual.com.br/ex-vice-governador-propoe-pacto-pela-educacao-no-am-com-5-eixos/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Samuel Hanan apresenta propostas ao governador eleito Omar Aziz (PSD) inspirado na criação da UEA (Universidade do Estado do Amazonas)",
-   "data": "2026-12-22T14:11:26Z",
-   "visto": "2026-12-22T14:43:41Z"
   }
  ]
 }
