@@ -1,7 +1,25 @@
 {
- "hash": "6c71445d7b64f869652d2e7606ad37f22f041640",
- "atualizado_em": "2026-12-30T13:53:10Z",
+ "hash": "76659cc4f261e58c4ee9836cf8a966ba1751dc22",
+ "atualizado_em": "2026-12-30T14:45:11Z",
  "items": [
+  {
+   "id": "9e3b311eb16e30d3",
+   "titulo": "Áudio: Comissão de Constituição e Justiça analisou quase 300 matérias em 2026",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026",
+   "fonte": "Agência Senado",
+   "resumo": "Em 23 reuniões ao longo de 2026, a Comissão de Constituição, Justiça e Cidadania do Senado (CCJ) analisou mais de 280 matérias. Foram propostas de emenda à Constituição, projetos…",
+   "data": "2026-12-30T14:17:48Z",
+   "visto": "2026-12-30T14:45:11Z"
+  },
+  {
+   "id": "b8b616a7c194e4d6",
+   "titulo": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+   "fonte": "Agência Senado",
+   "resumo": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento…",
+   "data": "2026-12-30T14:16:06Z",
+   "visto": "2026-12-30T14:45:11Z"
+  },
   {
    "id": "1f3aef5681de48f4",
    "titulo": "Nunes Marques autoriza diplomação de deputado de Rondônia condenado por corrupção",
@@ -1332,24 +1350,6 @@
    "fonte": "Agência Senado",
    "resumo": "Ao discursar em Plenário nesta terça-feira (22), o senador Veneziano Vital do Rêgo (MDB-PB) cobrou a continuidade das investigações sobre Daniel Vorcaro e as bets — forma de…",
    "data": "2026-12-22T16:18:32Z",
-   "visto": "2026-12-22T16:41:28Z"
-  },
-  {
-   "id": "8bfc1bf5e15fea08",
-   "titulo": "Áudio: Senado Cultural mantém programação no período da posse presidencial",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-cultural-mantem-programacao-no-periodo-da-posse-presidencial",
-   "fonte": "Agência Senado",
-   "resumo": "A visitação ao Congresso Nacional está suspensa para serviços de manutenção e preparativos para a posse presidencial, marcada para 5 de janeiro. As visitas guiadas serão retomadas…",
-   "data": "2026-12-22T15:51:03Z",
-   "visto": "2026-12-22T16:41:28Z"
-  },
-  {
-   "id": "97ff02a2d6d38d8a",
-   "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
-   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
-   "fonte": "Agência Brasil — Política",
-   "resumo": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio…",
-   "data": "2026-12-22T15:43:00Z",
    "visto": "2026-12-22T16:41:28Z"
   }
  ]
