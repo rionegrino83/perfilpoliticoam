@@ -1,7 +1,34 @@
 {
- "hash": "abc8e7cc329978d42ee4f97dc3e6a1b3ed1ee80f",
- "atualizado_em": "2026-12-31T17:15:18Z",
+ "hash": "391467b5b36d5524621a74043d3e70808efc385a",
+ "atualizado_em": "2026-12-31T23:03:29Z",
  "items": [
+  {
+   "id": "e6570e6aceb2147b",
+   "titulo": "Governo federal anuncia R$ 100 milhões para conter incêndios no Pará",
+   "link": "https://amazonasatual.com.br/governo-federal-anuncia-r-100-milhoes-para-conter-incendios-no-para/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Ministro do Desenvolvimento Regional, Waldez Góes, afirmou que cerca de metade do efetivo federal disponível está atuando no Pará contra os incêndios",
+   "data": "2026-12-31T22:34:15Z",
+   "visto": "2026-12-31T23:03:29Z"
+  },
+  {
+   "id": "30f88b7e890a7b46",
+   "titulo": "Bosco Saraiva reage à indicação para cargo no governo de Omar Aziz",
+   "link": "https://amazonasatual.com.br/bosco-saraiva-reage-a-indicacao-para-cargo-no-governo-de-omar-aziz/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Bosco Saraiva vai presidir a Cada (Companhia Amazonense de Desenvolvimento e Mobilização de Ativos)",
+   "data": "2026-12-31T22:14:26Z",
+   "visto": "2026-12-31T23:03:29Z"
+  },
+  {
+   "id": "ca5b67c78b5d3c42",
+   "titulo": "PL vai apurar denúncia de jornalista contra vereador Coronel Rosses",
+   "link": "https://amazonasatual.com.br/pl-vai-apurar-denuncia-de-jornalista-contra-vereador-coronel-rosses/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Alfredo Nascimento disse, em vídeo, que o Partido Liberal não vai aceitar agressões nem julgar ninguém antes da hora",
+   "data": "2026-12-31T22:10:29Z",
+   "visto": "2026-12-31T23:03:29Z"
+  },
   {
    "id": "2a0b8d13b3269aac",
    "titulo": "Omar Aziz diz que vai auditar dívida de R$ 14 bilhões herdada de Wilson Lima e Roberto Cidade",
@@ -1324,33 +1351,6 @@
    "resumo": "A Comissão de Segurança Pública (CSP) aprovou, na terça-feira (15), projeto de lei que isenta aeronaves civis de uso público de taxas de pouso, decolagem e uso de infraestrutura…",
    "data": "2026-12-23T13:55:27Z",
    "visto": "2026-12-23T14:45:01Z"
-  },
-  {
-   "id": "9fa68d571be5a203",
-   "titulo": "Polícia descobre plano de ataques em Brasília às vésperas da posse de Lula",
-   "link": "https://amazonasatual.com.br/policia-descobre-plano-de-ataques-em-brasilia-as-vesperas-da-posse-de-lula/",
-   "fonte": "Amazonas Atual",
-   "resumo": "Entre os locais alvos dos ataques estão o Congresso Nacional, o Palácio do Planalto, o aeroporto e o metrô de Brasília",
-   "data": "2026-12-23T13:47:58Z",
-   "visto": "2026-12-23T13:52:34Z"
-  },
-  {
-   "id": "657e0501e6450755",
-   "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
-   "fonte": "Agência Senado",
-   "resumo": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do…",
-   "data": "2026-12-23T13:39:55Z",
-   "visto": "2026-12-23T13:52:34Z"
-  },
-  {
-   "id": "0e7319305a936328",
-   "titulo": "Lula tem maior aprovação no Piauí e a menor em Roraima e Santa Catarina",
-   "link": "https://amazonasatual.com.br/lula-tem-maior-aprovacao-no-piaui-e-a-menor-em-roraima-e-santa-catarina/",
-   "fonte": "Amazonas Atual",
-   "resumo": "A Quaest realizou 25.786 entrevistas nas 27 unidades da federação, de 16 a 20 de dezembro de 2026 sobre o governo Lula",
-   "data": "2026-12-23T13:33:50Z",
-   "visto": "2026-12-23T13:52:34Z"
   }
  ]
 }
