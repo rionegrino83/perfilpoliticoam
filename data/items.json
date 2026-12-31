@@ -1,7 +1,25 @@
 {
- "hash": "df93357cb4b9928754a2e5a7f8a306928030d7fb",
- "atualizado_em": "2026-12-30T23:29:24Z",
+ "hash": "2b1e8e8387ade65f73372acd9cd0fbd43eb9953c",
+ "atualizado_em": "2026-12-31T01:33:11Z",
  "items": [
+  {
+   "id": "0d6f908d896f29bc",
+   "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível…",
+   "data": "2026-12-31T00:45:00Z",
+   "visto": "2026-12-31T01:33:11Z"
+  },
+  {
+   "id": "0115b4b275881a28",
+   "titulo": "Amom propõe programa estadual de moradia para pessoas com deficiência e moradores de áreas de risco",
+   "link": "https://amazonasatual.com.br/amom-propoe-programa-estadual-de-moradia-para-pessoas-com-deficiencia-e-moradores-de-areas-de-risco/",
+   "fonte": "Amazonas Atual",
+   "resumo": "Proposta foi apresentada ao governador eleito, Omar Aziz, e será custeada por emendas parlamentares destinadas ao Governo do Amazonas",
+   "data": "2026-12-31T00:15:23Z",
+   "visto": "2026-12-31T01:33:11Z"
+  },
   {
    "id": "64ab67127dc33017",
    "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
@@ -1333,24 +1351,6 @@
    "resumo": "Relator dos casos de atos golpistas do 8 de janeiro, o ministro aplicou a Lei da Dosimetria para reduzir sentenças",
    "data": "2026-12-23T12:33:47Z",
    "visto": "2026-12-23T12:45:52Z"
-  },
-  {
-   "id": "201ad65ba5900037",
-   "titulo": "Senado suspende resolução do Conanda sobre crianças vítimas de estupro",
-   "link": "https://amazonasatual.com.br/senado-suspende-resolucao-do-conanda-sobre-criancas-vitimas-de-estupro/",
-   "fonte": "Amazonas Atual",
-   "resumo": "A norma tratava de procedimentos para situações previstas em lei, como a interrupção da gravidez decorrente de estupro",
-   "data": "2026-12-23T12:31:00Z",
-   "visto": "2026-12-23T14:45:01Z"
-  },
-  {
-   "id": "9c70b233d3f738af",
-   "titulo": "Lula e Alckmin pedem ao TSE fim de ação de Flávio sobre abuso de poder político",
-   "link": "https://amazonasatual.com.br/lula-e-alckmin-pedem-ao-tse-fim-de-acao-de-flavio-sobre-abuso-de-poder-politico/",
-   "fonte": "Amazonas Atual",
-   "resumo": "O senador, que está fugido nos EUA, acusa o presidente e o vice reeleitos de usar estrutura do governo na campanha",
-   "data": "2026-12-23T12:07:00Z",
-   "visto": "2026-12-23T13:52:34Z"
   }
  ]
 }
