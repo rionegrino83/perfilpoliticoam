@@ -1,7 +1,16 @@
 {
- "hash": "063ab50202ca4265ab01f24da5cb484e9f8b0a09",
- "atualizado_em": "2026-12-31T15:17:00Z",
+ "hash": "abc8e7cc329978d42ee4f97dc3e6a1b3ed1ee80f",
+ "atualizado_em": "2026-12-31T17:15:18Z",
  "items": [
+  {
+   "id": "2a0b8d13b3269aac",
+   "titulo": "Omar Aziz diz que vai auditar dívida de R$ 14 bilhões herdada de Wilson Lima e Roberto Cidade",
+   "link": "https://amazonasatual.com.br/omar-aziz-diz-que-vai-auditar-divida-de-r-14-bilhoes-herdada-de-wilson-lima-e-roberto-cidade/",
+   "fonte": "Amazonas Atual",
+   "resumo": "“Eu vou auditar, porque muitas dessas dívidas não existem”, afirmou o governador eleito na última entrevista concedida neste ano",
+   "data": "2026-12-31T17:09:14Z",
+   "visto": "2026-12-31T17:15:18Z"
+  },
   {
    "id": "fbe5aeffb8197753",
    "titulo": "Isenção de taxa sobre frete aquaviário no Norte e Nordeste é prorrogada até 2032",
@@ -1341,15 +1350,6 @@
    "fonte": "Amazonas Atual",
    "resumo": "A Quaest realizou 25.786 entrevistas nas 27 unidades da federação, de 16 a 20 de dezembro de 2026 sobre o governo Lula",
    "data": "2026-12-23T13:33:50Z",
-   "visto": "2026-12-23T13:52:34Z"
-  },
-  {
-   "id": "f1913eb913e3368a",
-   "titulo": "Governo vai instalar supercomputador de IA de R$ 1 bilhão em Macaíba",
-   "link": "https://amazonasatual.com.br/governo-vai-instalar-supercomputador-de-ia-de-r-1-bilhao-em-macaiba/",
-   "fonte": "Amazonas Atual",
-   "resumo": "A supermáquina de inteligência artificial atenderá todo o país e será uma das dez maiores do mundo",
-   "data": "2026-12-23T13:28:14Z",
    "visto": "2026-12-23T13:52:34Z"
   }
  ]
