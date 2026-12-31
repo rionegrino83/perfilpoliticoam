@@ -1,7 +1,25 @@
 {
- "hash": "50eba0b87a47c3b1f931fc8558d31a6e18ea0216",
- "atualizado_em": "2026-12-31T13:29:38Z",
+ "hash": "01b2ab525ac6375ca9a9b9b03a2783377492aaf5",
+ "atualizado_em": "2026-12-31T14:25:55Z",
  "items": [
+  {
+   "id": "c1977a01aefc56f2",
+   "titulo": "Lula busca cargo para Marina representar o Brasil no cenário internacional",
+   "link": "https://amazonasatual.com.br/lula-busca-cargo-para-marina-representar-o-brasil-no-cenario-internacional/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A informação foi divulgada após Lula anunciar Jorge Viana como novo ministro do Meio Ambiente para o quarto mandato",
+   "data": "2026-12-31T13:55:26Z",
+   "visto": "2026-12-31T14:25:55Z"
+  },
+  {
+   "id": "cacbaff117c0a747",
+   "titulo": "Desembargador tira Rafael Braz da presidência da Câmara de Caapiranga",
+   "link": "https://amazonasatual.com.br/desembargador-tira-rafael-braz-da-presidencia-da-camara-de-caapiranga/",
+   "fonte": "Amazonas Atual",
+   "resumo": "A medida foi tomada diante da resistência do parlamentar em cumprir ordens judiciais para realizar nova eleição da Mesa Diretora",
+   "data": "2026-12-31T13:49:06Z",
+   "visto": "2026-12-31T14:25:55Z"
+  },
   {
    "id": "52648ec40c07562f",
    "titulo": "Lula nomeia novos ministros e define equipe para o quarto mandato",
@@ -1333,24 +1351,6 @@
    "resumo": "Análise é de ação em que o INSS negou a concessão do salário-maternidade e alegou tentativa de burla do sistema previdenciário",
    "data": "2026-12-23T13:04:39Z",
    "visto": "2026-12-23T13:52:34Z"
-  },
-  {
-   "id": "1a44a0ef66e98c31",
-   "titulo": "Seis políticos podem ter a candidatura anulada; eles são réus na Justiça Eleitoral",
-   "link": "https://amazonasatual.com.br/seis-politicos-podem-ter-a-candidatura-anulada-eles-sao-reus-na-justica-eleitoral/",
-   "fonte": "Amazonas Atual",
-   "resumo": "A diplomação oficializa o resultado do pleito e os habilita a tomar posse, mas não encerra a possibilidade de perda dos mandatos",
-   "data": "2026-12-23T12:37:09Z",
-   "visto": "2026-12-23T12:45:52Z"
-  },
-  {
-   "id": "0794fe172aafe61b",
-   "titulo": "Áudio: Criação do Dia Nacional da Previdência Complementar vai à sanção",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/criacao-do-dia-nacional-da-previdencia-complementar-vai-a-sancao",
-   "fonte": "Agência Senado",
-   "resumo": "Seguiu para sanção presidencial projeto que cria o Dia Nacional da Previdência Complementar, em 16 de abril. O PL 3.346/2025 foi aprovado pela Comissão de Assuntos Sociais, em…",
-   "data": "2026-12-23T12:36:02Z",
-   "visto": "2026-12-23T12:45:52Z"
   }
  ]
 }
