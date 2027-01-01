@@ -1,7 +1,16 @@
 {
- "hash": "391467b5b36d5524621a74043d3e70808efc385a",
- "atualizado_em": "2026-12-31T23:03:29Z",
+ "hash": "342c826c6465a59911d4a1028051a42a604649e4",
+ "atualizado_em": "2027-01-01T15:42:01Z",
  "items": [
+  {
+   "id": "6f93a5f352ae322f",
+   "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+   "fonte": "Agência Brasil — Política",
+   "resumo": "A posse para o quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília, se aproxima. Pela primeira vez, a cerimônia cívico-popular será realizada em 5 de janeiro, e…",
+   "data": "2027-01-01T15:00:00Z",
+   "visto": "2027-01-01T15:42:01Z"
+  },
   {
    "id": "e6570e6aceb2147b",
    "titulo": "Governo federal anuncia R$ 100 milhões para conter incêndios no Pará",
@@ -1341,15 +1350,6 @@
    "fonte": "Amazonas Atual",
    "resumo": "Despacho foi proferido em nova ação de vereador contra o aumento do imposto. Ao menos três ações questionam a aplicação das novas alíquotas",
    "data": "2026-12-23T14:01:41Z",
-   "visto": "2026-12-23T14:45:01Z"
-  },
-  {
-   "id": "82ac2a7bd5a4303a",
-   "titulo": "Áudio: CSP aprova isenção de taxas para aeronaves estaduais e municipais",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
-   "fonte": "Agência Senado",
-   "resumo": "A Comissão de Segurança Pública (CSP) aprovou, na terça-feira (15), projeto de lei que isenta aeronaves civis de uso público de taxas de pouso, decolagem e uso de infraestrutura…",
-   "data": "2026-12-23T13:55:27Z",
    "visto": "2026-12-23T14:45:01Z"
   }
  ]
